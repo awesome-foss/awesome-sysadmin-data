@@ -9,7 +9,7 @@ tags:
   - Miscellaneous
 source_code_url: https://github.com/phpList/phplist3
 stargazers_count: 883
-updated_at: '2026-10-19'
+updated_at: '2026-11-29'
 archived: false
 current_release:
   tag: v3.7.0-RC5
@@ -26,4 +26,4 @@ commit_history:
   2026-08: 10
   2026-09: 1
   2026-10: 1
-  2026-11: 0
+  2026-11: 1

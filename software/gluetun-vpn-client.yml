@@ -8,8 +8,8 @@ platforms:
 tags:
   - VPN
 source_code_url: https://github.com/passteque/gluetun
-stargazers_count: 16229
-updated_at: '2026-11-28'
+stargazers_count: 16240
+updated_at: '2026-11-29'
 archived: false
 current_release:
   tag: v3.41.4-rc2
