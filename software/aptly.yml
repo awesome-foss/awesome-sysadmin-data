@@ -8,14 +8,13 @@ platforms:
 tags:
   - Packaging
 source_code_url: https://github.com/aptly-dev/aptly
-stargazers_count: 2893
-updated_at: '2026-11-28'
+stargazers_count: 2894
+updated_at: '2026-11-30'
 archived: false
 current_release:
   tag: v1.6.3
   published_at: '2026-06-25'
 commit_history:
-  2025-12: 12
   2026-01: 30
   2026-02: 4
   2026-03: 2
@@ -26,4 +25,5 @@ commit_history:
   2026-08: 0
   2026-09: 4
   2026-10: 23
-  2026-11: 69
+  2026-11: 77
+  2026-12: 0

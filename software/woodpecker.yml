@@ -8,14 +8,13 @@ platforms:
 tags:
   - Continuous Integration & Continuous Deployment
 source_code_url: https://github.com/woodpecker-ci/woodpecker
-stargazers_count: 8303
-updated_at: '2026-11-30'
+stargazers_count: 8307
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: v3.21.0
   published_at: '2026-11-25'
 commit_history:
-  2025-12: 81
   2026-01: 108
   2026-02: 108
   2026-03: 161
@@ -26,4 +25,5 @@ commit_history:
   2026-08: 127
   2026-09: 71
   2026-10: 217
-  2026-11: 151
+  2026-11: 156
+  2026-12: 1

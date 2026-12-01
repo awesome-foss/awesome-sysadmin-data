@@ -8,14 +8,13 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/AnalogJ/scrutiny
-stargazers_count: 8480
+stargazers_count: 8486
 updated_at: '2026-11-23'
 archived: false
 current_release:
   tag: v0.10.0
   published_at: '2026-11-01'
 commit_history:
-  2025-12: 0
   2026-01: 1
   2026-02: 46
   2026-03: 5
@@ -27,3 +26,4 @@ commit_history:
   2026-09: 20
   2026-10: 20
   2026-11: 9
+  2026-12: 0

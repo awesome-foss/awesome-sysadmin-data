@@ -8,14 +8,13 @@ platforms:
 tags:
   - VPN
 source_code_url: https://github.com/firezone/firezone
-stargazers_count: 9208
-updated_at: '2026-11-30'
+stargazers_count: 9206
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: headless-client-1.5.16
   published_at: '2026-11-10'
 commit_history:
-  2025-12: 371
   2026-01: 286
   2026-02: 308
   2026-03: 252
@@ -26,4 +25,5 @@ commit_history:
   2026-08: 393
   2026-09: 485
   2026-10: 435
-  2026-11: 579
+  2026-11: 609
+  2026-12: 36

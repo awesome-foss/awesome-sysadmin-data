@@ -9,14 +9,13 @@ platforms:
 tags:
   - Deployment Automation
 source_code_url: https://github.com/apache/cloudstack
-stargazers_count: 3139
-updated_at: '2026-11-26'
+stargazers_count: 3140
+updated_at: '2026-11-30'
 archived: false
 current_release:
   tag: 4.23.0.0
   published_at: '2026-09-02'
 commit_history:
-  2025-12: 69
   2026-01: 200
   2026-02: 59
   2026-03: 88
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 80
   2026-09: 101
   2026-10: 70
-  2026-11: 58
+  2026-11: 60
+  2026-12: 0

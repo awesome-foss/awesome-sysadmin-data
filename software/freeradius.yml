@@ -8,14 +8,13 @@ platforms:
 tags:
   - Identity Management - LDAP
 source_code_url: https://github.com/FreeRADIUS/freeradius-server
-stargazers_count: 2684
-updated_at: '2026-11-29'
+stargazers_count: 2689
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: release_3_2_11
   published_at: '2026-11-26'
 commit_history:
-  2025-12: 193
   2026-01: 293
   2026-02: 509
   2026-03: 473
@@ -26,4 +25,5 @@ commit_history:
   2026-08: 659
   2026-09: 413
   2026-10: 582
-  2026-11: 255
+  2026-11: 270
+  2026-12: 3

@@ -8,14 +8,13 @@ platforms:
 tags:
   - Queuing
 source_code_url: https://github.com/gearman/gearmand
-stargazers_count: 764
+stargazers_count: 763
 updated_at: '2026-11-15'
 archived: false
 current_release:
   tag: 2.2.0
   published_at: '2026-10-19'
 commit_history:
-  2025-12: 0
   2026-01: 2
   2026-02: 0
   2026-03: 5
@@ -27,3 +26,4 @@ commit_history:
   2026-09: 6
   2026-10: 31
   2026-11: 13
+  2026-12: 0

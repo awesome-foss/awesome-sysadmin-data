@@ -8,14 +8,13 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/wazuh/wazuh
-stargazers_count: 17979
-updated_at: '2026-11-28'
+stargazers_count: 18008
+updated_at: '2026-11-30'
 archived: false
 current_release:
   tag: v4.14.11
   published_at: '2026-11-25'
 commit_history:
-  2025-12: 502
   2026-01: 494
   2026-02: 560
   2026-03: 809
@@ -26,4 +25,5 @@ commit_history:
   2026-08: 1362
   2026-09: 1568
   2026-10: 1661
-  2026-11: 1518
+  2026-11: 1520
+  2026-12: 0

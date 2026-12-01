@@ -8,14 +8,13 @@ platforms:
 tags:
   - Identity Management - Single Sign-On (SSO)
 source_code_url: https://github.com/goauthentik/authentik
-stargazers_count: 26514
+stargazers_count: 26527
 updated_at: '2026-11-30'
 archived: false
 current_release:
   tag: version/2026.11.0-rc3
   published_at: '2026-11-29'
 commit_history:
-  2025-12: 371
   2026-01: 428
   2026-02: 385
   2026-03: 401
@@ -26,4 +25,5 @@ commit_history:
   2026-08: 449
   2026-09: 534
   2026-10: 469
-  2026-11: 487
+  2026-11: 518
+  2026-12: 0

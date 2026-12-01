@@ -10,13 +10,12 @@ tags:
 source_code_url: https://github.com/concourse/concourse
 demo_url: https://ci.concourse-ci.org/
 stargazers_count: 7945
-updated_at: '2026-11-27'
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: v8.3.4
   published_at: '2026-11-24'
 commit_history:
-  2025-12: 53
   2026-01: 86
   2026-02: 81
   2026-03: 57
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 50
   2026-09: 60
   2026-10: 99
-  2026-11: 40
+  2026-11: 44
+  2026-12: 3

@@ -8,14 +8,13 @@ platforms:
 tags:
   - Software Containers
 source_code_url: https://github.com/docker/compose
-stargazers_count: 39087
-updated_at: '2026-11-27'
+stargazers_count: 39146
+updated_at: '2026-11-30'
 archived: false
 current_release:
   tag: v5.8.1
   published_at: '2026-11-27'
 commit_history:
-  2025-12: 40
   2026-01: 43
   2026-02: 19
   2026-03: 46
@@ -26,4 +25,5 @@ commit_history:
   2026-08: 138
   2026-09: 146
   2026-10: 238
-  2026-11: 130
+  2026-11: 140
+  2026-12: 0

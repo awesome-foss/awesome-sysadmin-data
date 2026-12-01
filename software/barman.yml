@@ -15,7 +15,6 @@ current_release:
   tag: release/3.21.0
   published_at: '2026-11-18'
 commit_history:
-  2025-12: 5
   2026-01: 48
   2026-02: 62
   2026-03: 114
@@ -27,3 +26,4 @@ commit_history:
   2026-09: 30
   2026-10: 54
   2026-11: 46
+  2026-12: 0

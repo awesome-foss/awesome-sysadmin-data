@@ -9,14 +9,13 @@ platforms:
 tags:
   - Distributed Filesystems
 source_code_url: https://github.com/gluster/glusterfs
-stargazers_count: 5273
+stargazers_count: 5274
 updated_at: '2026-11-25'
 archived: false
 current_release:
   tag: v11.2
   published_at: '2025-07-02'
 commit_history:
-  2025-12: 0
   2026-01: 0
   2026-02: 2
   2026-03: 0
@@ -28,3 +27,4 @@ commit_history:
   2026-09: 18
   2026-10: 7
   2026-11: 2
+  2026-12: 0

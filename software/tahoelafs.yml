@@ -15,7 +15,6 @@ current_release:
   tag: tahoe-lafs-1.19.0
   published_at: '2024-11-28'
 commit_history:
-  2025-12: 6
   2026-01: 3
   2026-02: 0
   2026-03: 0
@@ -27,3 +26,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 31
+  2026-12: 0

@@ -8,14 +8,13 @@ platforms:
 tags:
   - Deployment Automation
 source_code_url: https://github.com/cobbler/cobbler
-stargazers_count: 2780
-updated_at: '2026-11-29'
+stargazers_count: 2781
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: v4.0.1
   published_at: '2026-11-29'
 commit_history:
-  2025-12: 3
   2026-01: 41
   2026-02: 1
   2026-03: 0
@@ -27,3 +26,4 @@ commit_history:
   2026-09: 16
   2026-10: 146
   2026-11: 139
+  2026-12: 3

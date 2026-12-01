@@ -9,14 +9,13 @@ platforms:
 tags:
   - Identity Management - Tools and web interfaces
 source_code_url: https://github.com/pomerium/pomerium
-stargazers_count: 5122
-updated_at: '2026-11-27'
+stargazers_count: 5123
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: v0.34.2
   published_at: '2026-11-25'
 commit_history:
-  2025-12: 48
   2026-01: 50
   2026-02: 64
   2026-03: 55
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 38
   2026-09: 68
   2026-10: 80
-  2026-11: 85
+  2026-11: 89
+  2026-12: 1

@@ -8,14 +8,13 @@ platforms:
 tags:
   - Software Containers
 source_code_url: https://github.com/portainer/portainer
-stargazers_count: 38938
-updated_at: '2026-11-27'
+stargazers_count: 38942
+updated_at: '2026-11-29'
 archived: false
 current_release:
   tag: 2.45.4
   published_at: '2026-11-18'
 commit_history:
-  2025-12: 44
   2026-01: 71
   2026-02: 61
   2026-03: 90
@@ -26,4 +25,5 @@ commit_history:
   2026-08: 58
   2026-09: 27
   2026-10: 25
-  2026-11: 38
+  2026-11: 39
+  2026-12: 0
