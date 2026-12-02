@@ -9,7 +9,7 @@ tags:
   - Backups
 source_code_url: https://github.com/rdiff-backup/rdiff-backup
 stargazers_count: 1273
-updated_at: '2026-11-30'
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: weekly
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 0
   2026-10: 2
   2026-11: 5
-  2026-12: 0
+  2026-12: 1

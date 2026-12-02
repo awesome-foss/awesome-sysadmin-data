@@ -9,7 +9,7 @@ tags:
   - Network Configuration Management
 source_code_url: https://github.com/rconfig/rconfig
 stargazers_count: 225
-updated_at: '2026-11-29'
+updated_at: '2026-12-01'
 archived: false
 commit_history:
   2026-01: 18
@@ -23,7 +23,7 @@ commit_history:
   2026-09: 12
   2026-10: 7
   2026-11: 38
-  2026-12: 0
+  2026-12: 2
 current_release:
-  tag: core-8.3.2
-  published_at: '2026-11-29'
+  tag: core-8.3.4
+  published_at: '2026-12-01'

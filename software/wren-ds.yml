@@ -9,11 +9,11 @@ tags:
   - Identity Management - LDAP
 source_code_url: https://github.com/WrenSecurity/wrends
 stargazers_count: 45
-updated_at: '2026-11-17'
+updated_at: '2026-12-01'
 archived: false
 current_release:
-  tag: 5.1.1
-  published_at: '2026-05-22'
+  tag: 5.1.2
+  published_at: '2026-12-01'
 commit_history:
   2026-06: 1
   2026-07: 12
@@ -21,4 +21,4 @@ commit_history:
   2026-09: 7
   2026-10: 0
   2026-11: 8
-  2026-12: 0
+  2026-12: 4

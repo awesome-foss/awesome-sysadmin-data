@@ -9,7 +9,7 @@ tags:
   - Network Configuration Management
 source_code_url: https://github.com/GNS3/gns3-gui/
 stargazers_count: 2690
-updated_at: '2026-11-30'
+updated_at: '2026-12-01'
 archived: false
 current_release:
   tag: v3.1.0a7
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 1
-  2026-12: 0
+  2026-12: 1

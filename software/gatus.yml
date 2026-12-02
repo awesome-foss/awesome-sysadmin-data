@@ -10,8 +10,8 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/TwiN/gatus
 demo_url: https://status.twin.sh
-stargazers_count: 13007
-updated_at: '2026-11-30'
+stargazers_count: 13014
+updated_at: '2026-12-02'
 archived: false
 current_release:
   tag: v5.38.0
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 4
   2026-10: 14
   2026-11: 15
-  2026-12: 0
+  2026-12: 1

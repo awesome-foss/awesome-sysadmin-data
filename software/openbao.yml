@@ -12,8 +12,8 @@ tags:
   - Identity Management - Tools and web interfaces
 source_code_url: https://github.com/openbao/openbao
 related_software_url: https://github.com/openbao/openbao-plugins
-stargazers_count: 9351
-updated_at: '2026-11-26'
+stargazers_count: 9401
+updated_at: '2026-12-02'
 archived: false
 current_release:
   tag: v2.7.3
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 125
   2026-10: 122
   2026-11: 109
-  2026-12: 0
+  2026-12: 2

@@ -8,12 +8,12 @@ platforms:
 tags:
   - Continuous Integration & Continuous Deployment
 source_code_url: https://github.com/werf/werf
-stargazers_count: 4738
-updated_at: '2026-12-01'
+stargazers_count: 4739
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: v3.14.0
-  published_at: '2026-11-30'
+  tag: v2.86.0
+  published_at: '2026-12-02'
 commit_history:
   2026-01: 32
   2026-02: 48
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 231
   2026-10: 94
   2026-11: 70
-  2026-12: 2
+  2026-12: 6

@@ -8,12 +8,12 @@ platforms:
 tags:
   - Service Discovery
 source_code_url: https://github.com/hashicorp/consul
-stargazers_count: 30133
-updated_at: '2026-11-30'
+stargazers_count: 30135
+updated_at: '2026-12-02'
 archived: false
 current_release:
-  tag: v2.1.0
-  published_at: '2026-10-22'
+  tag: v2.1.1
+  published_at: '2026-12-01'
 commit_history:
   2026-01: 9
   2026-02: 22
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 33
   2026-10: 35
   2026-11: 31
-  2026-12: 0
+  2026-12: 5
