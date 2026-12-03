@@ -1,0 +1,13 @@
+name: Reins
+website_url: https://v-t-v.github.io/reins/
+description: Self-hosted remote monitoring and management platform. Agents connect out over reverse WebSocket, with mTLS, a hash-chained audit log, and an MCP server for AI clients.
+source_code_url: https://github.com/V-T-V/reins
+licenses:
+  - MIT
+platforms:
+  - Go
+  - Docker
+tags:
+  - Control Panels
+  - Automation
+related_software_url: https://github.com/V-T-V/reins-mcp
