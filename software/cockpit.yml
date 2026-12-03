@@ -8,12 +8,12 @@ platforms:
 tags:
   - Control Panels
 source_code_url: https://github.com/cockpit-project/cockpit
-stargazers_count: 15452
-updated_at: '2026-12-02'
+stargazers_count: 15461
+updated_at: '2026-12-03'
 archived: false
 current_release:
-  tag: '373'
-  published_at: '2026-11-27'
+  tag: '366.2'
+  published_at: '2026-12-03'
 commit_history:
   2026-01: 163
   2026-02: 76
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 76
   2026-10: 118
   2026-11: 89
-  2026-12: 8
+  2026-12: 34

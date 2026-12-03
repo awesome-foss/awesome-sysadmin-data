@@ -8,8 +8,8 @@ platforms:
 tags:
   - Troubleshooting
 source_code_url: https://gitlab.com/wireshark/wireshark
-stargazers_count: 1677
-updated_at: '2026-12-02'
+stargazers_count: 1678
+updated_at: '2026-12-03'
 archived: false
 current_release:
   tag: v4.6.4

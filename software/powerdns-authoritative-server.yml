@@ -8,8 +8,8 @@ platforms:
 tags:
   - DNS - Servers
 source_code_url: https://github.com/PowerDNS/pdns
-stargazers_count: 4533
-updated_at: '2026-12-02'
+stargazers_count: 4532
+updated_at: '2026-12-03'
 archived: false
 commit_history:
   2026-01: 290
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 285
   2026-10: 221
   2026-11: 361
-  2026-12: 13
+  2026-12: 41

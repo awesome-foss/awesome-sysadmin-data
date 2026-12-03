@@ -8,8 +8,8 @@ platforms:
 tags:
   - Backups
 source_code_url: https://github.com/restic/restic
-stargazers_count: 37631
-updated_at: '2026-12-01'
+stargazers_count: 37661
+updated_at: '2026-12-02'
 archived: false
 current_release:
   tag: v0.20.0
@@ -25,5 +25,5 @@ commit_history:
   2026-08: 17
   2026-09: 16
   2026-10: 18
-  2026-11: 94
-  2026-12: 6
+  2026-11: 95
+  2026-12: 9
