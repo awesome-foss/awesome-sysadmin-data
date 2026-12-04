@@ -1,6 +1,6 @@
 name: ISC Kea DHCP
 website_url: https://www.isc.org/kea
-description: 'Modern, extensible open-source DHCPv4 and DHCPv6 server with REST APIs and SQL backends.'
+description: 'Modern, extensible DHCPv4 and DHCPv6 server with REST APIs and SQL backends.'
 licenses:
   - MPL-2.0
 platforms:
