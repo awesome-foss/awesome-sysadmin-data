@@ -10,8 +10,8 @@ platforms:
 tags:
   - PaaS
 source_code_url: https://github.com/nhost/nhost
-stargazers_count: 9400
-updated_at: '2026-12-03'
+stargazers_count: 9401
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: '@nhost/dashboard@3.14.0'
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 106
   2026-10: 131
   2026-11: 105
-  2026-12: 17
+  2026-12: 18

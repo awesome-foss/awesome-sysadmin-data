@@ -8,8 +8,8 @@ platforms:
 tags:
   - Continuous Integration & Continuous Deployment
 source_code_url: https://github.com/php-censor/php-censor
-stargazers_count: 686
-updated_at: '2026-12-03'
+stargazers_count: 685
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: 2.1.8
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 70
-  2026-12: 16
+  2026-12: 18

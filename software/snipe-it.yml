@@ -9,11 +9,11 @@ tags:
   - IT Asset Management
 source_code_url: https://github.com/grokability/snipe-it
 stargazers_count: 15326
-updated_at: '2026-12-03'
+updated_at: '2026-12-04'
 archived: false
 current_release:
-  tag: v8.8.5
-  published_at: '2026-12-02'
+  tag: v8.8.6
+  published_at: '2026-12-04'
 commit_history:
   2026-01: 259
   2026-02: 294
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 518
   2026-10: 722
   2026-11: 807
-  2026-12: 86
+  2026-12: 91

@@ -9,7 +9,7 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/riemann/riemann
 stargazers_count: 4267
-updated_at: '2026-04-05'
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: 0.3.12
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 0
-  2026-12: 0
+  2026-12: 1

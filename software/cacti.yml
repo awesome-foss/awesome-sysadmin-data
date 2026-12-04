@@ -8,8 +8,8 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/Cacti/cacti
-stargazers_count: 1900
-updated_at: '2026-12-03'
+stargazers_count: 1901
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: release/1.2.31
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 97
   2026-10: 180
   2026-11: 231
-  2026-12: 34
+  2026-12: 48

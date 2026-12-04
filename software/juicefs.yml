@@ -8,8 +8,8 @@ platforms:
 tags:
   - Distributed Filesystems
 source_code_url: https://github.com/juicedata/juicefs
-stargazers_count: 14803
-updated_at: '2026-12-03'
+stargazers_count: 14804
+updated_at: '2026-12-04'
 archived: false
 current_release:
   tag: v1.4.2
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 67
   2026-10: 83
   2026-11: 90
-  2026-12: 21
+  2026-12: 23
