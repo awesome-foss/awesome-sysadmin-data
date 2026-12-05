@@ -1,5 +1,5 @@
 name: Ralph
-website_url: https://ralph.allegro.tech/
+website_url: https://ralph-ng.readthedocs.io/
 description: Asset management, DCIM and CMDB system for large Data Centers as well as smaller LAN networks.
 licenses:
   - Apache-2.0
