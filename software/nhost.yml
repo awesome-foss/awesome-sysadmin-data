@@ -10,7 +10,7 @@ platforms:
 tags:
   - PaaS
 source_code_url: https://github.com/nhost/nhost
-stargazers_count: 9401
+stargazers_count: 9403
 updated_at: '2026-12-04'
 archived: false
 current_release:
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 106
   2026-10: 131
   2026-11: 105
-  2026-12: 18
+  2026-12: 22
