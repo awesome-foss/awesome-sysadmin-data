@@ -9,12 +9,12 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/nezhahq/nezha
-stargazers_count: 10451
-updated_at: '2026-12-01'
+stargazers_count: 10452
+updated_at: '2026-12-06'
 archived: false
 current_release:
-  tag: v2.8.4
-  published_at: '2026-11-30'
+  tag: v2.11.0
+  published_at: '2026-12-06'
 commit_history:
   2026-01: 11
   2026-02: 11
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 34
   2026-10: 26
   2026-11: 116
-  2026-12: 1
+  2026-12: 14
