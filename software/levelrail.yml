@@ -1,7 +1,7 @@
 name: "Levelrail"
 website_url: "https://levelrail.com"
 source_code_url: "https://github.com/glincker/levelrail"
-description: "Self-hosted deployment platform: git push to your own servers with automatic HTTPS, previews, rollbacks, metrics and log search."
+description: "Lightweight self-hosted deployment platform in one Go binary (about 200 MB RAM): git push to your own servers with automatic HTTPS, previews, rollbacks, metrics and log search."
 licenses:
   - Apache-2.0
 platforms:
