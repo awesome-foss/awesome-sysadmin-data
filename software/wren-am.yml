@@ -9,7 +9,7 @@ tags:
   - Identity Management - Single Sign-On (SSO)
 source_code_url: https://github.com/WrenSecurity/wrenam
 stargazers_count: 55
-updated_at: '2026-12-02'
+updated_at: '2026-12-06'
 archived: false
 current_release:
   tag: 15.3.1
@@ -21,4 +21,4 @@ commit_history:
   2026-09: 10
   2026-10: 9
   2026-11: 36
-  2026-12: 2
+  2026-12: 4

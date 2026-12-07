@@ -9,12 +9,12 @@ platforms:
 tags:
   - Continuous Integration & Continuous Deployment
 source_code_url: https://github.com/stategraph/stategraph
-stargazers_count: 1331
-updated_at: '2026-12-04'
+stargazers_count: 1332
+updated_at: '2026-12-06'
 archived: false
 current_release:
-  tag: 3.2.51
-  published_at: '2026-12-04'
+  tag: 3.2.52
+  published_at: '2026-12-06'
 commit_history:
   2026-01: 128
   2026-02: 39
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 120
   2026-10: 93
   2026-11: 95
-  2026-12: 8
+  2026-12: 10
