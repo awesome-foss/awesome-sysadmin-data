@@ -9,11 +9,11 @@ tags:
   - Identity Management - LDAP
 source_code_url: https://github.com/389ds/389-ds-base
 stargazers_count: 302
-updated_at: '2026-12-05'
+updated_at: '2026-12-07'
 archived: false
 current_release:
-  tag: 389-ds-base-3.4.1
-  published_at: '2026-12-01'
+  tag: 389-ds-base-2.10.0
+  published_at: '2026-12-07'
 commit_history:
   2026-01: 24
   2026-02: 48
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 60
   2026-10: 44
   2026-11: 40
-  2026-12: 13
+  2026-12: 22

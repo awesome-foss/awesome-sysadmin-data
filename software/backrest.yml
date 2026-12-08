@@ -9,12 +9,12 @@ platforms:
 tags:
   - Backups
 source_code_url: https://github.com/garethgeorge/backrest
-stargazers_count: 8070
-updated_at: '2026-12-07'
+stargazers_count: 8076
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v1.14.1
-  published_at: '2026-07-12'
+  tag: v1.15.0-beta.1
+  published_at: '2026-12-07'
 commit_history:
   2026-01: 37
   2026-02: 16
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 0
-  2026-12: 98
+  2026-12: 112

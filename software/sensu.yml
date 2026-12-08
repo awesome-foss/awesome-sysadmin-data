@@ -9,11 +9,11 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/sensu/sensu-go
 stargazers_count: 1115
-updated_at: '2026-12-02'
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: v6.15.0
-  published_at: '2026-10-14'
+  tag: v6.16.0
+  published_at: '2026-12-08'
 commit_history:
   2026-01: 0
   2026-02: 0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 13
   2026-10: 10
   2026-11: 63
-  2026-12: 4
+  2026-12: 6

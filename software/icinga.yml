@@ -9,11 +9,11 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/Icinga/icinga2
 stargazers_count: 2252
-updated_at: '2026-12-03'
+updated_at: '2026-12-07'
 archived: false
 current_release:
-  tag: v2.16.6
-  published_at: '2026-10-28'
+  tag: v2.16.7
+  published_at: '2026-12-07'
 commit_history:
   2026-01: 40
   2026-02: 39
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 52
   2026-10: 100
   2026-11: 27
-  2026-12: 4
+  2026-12: 15

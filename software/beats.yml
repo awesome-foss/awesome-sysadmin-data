@@ -8,12 +8,12 @@ platforms:
 tags:
   - Metrics & Metric Collection
 source_code_url: https://github.com/elastic/beats
-stargazers_count: 12656
-updated_at: '2026-12-06'
+stargazers_count: 12657
+updated_at: '2026-12-07'
 archived: false
 current_release:
-  tag: v9.4.10
-  published_at: '2026-11-23'
+  tag: v9.6.0
+  published_at: '2026-12-07'
 commit_history:
   2026-01: 77
   2026-02: 113
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 158
   2026-10: 174
   2026-11: 139
-  2026-12: 31
+  2026-12: 37

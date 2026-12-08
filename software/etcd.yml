@@ -8,8 +8,8 @@ platforms:
 tags:
   - Service Discovery
 source_code_url: https://github.com/etcd-io/etcd
-stargazers_count: 52702
-updated_at: '2026-12-04'
+stargazers_count: 52712
+updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: v3.7.4
@@ -25,5 +25,5 @@ commit_history:
   2026-08: 75
   2026-09: 62
   2026-10: 88
-  2026-11: 127
-  2026-12: 9
+  2026-11: 128
+  2026-12: 16

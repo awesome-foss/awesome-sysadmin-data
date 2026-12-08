@@ -9,11 +9,11 @@ tags:
   - Metrics & Metric Collection
 source_code_url: https://github.com/collectd/collectd
 stargazers_count: 3373
-updated_at: '2026-12-05'
+updated_at: '2026-12-08'
 archived: false
 current_release:
-  tag: collectd-6.1.3
-  published_at: '2026-12-05'
+  tag: collectd-6.1.9
+  published_at: '2026-12-07'
 commit_history:
   2026-01: 0
   2026-02: 0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 0
   2026-10: 5
   2026-11: 0
-  2026-12: 21
+  2026-12: 155
