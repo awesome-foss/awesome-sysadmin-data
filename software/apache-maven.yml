@@ -9,7 +9,7 @@ tags:
   - Automation
 source_code_url: https://github.com/apache/maven
 stargazers_count: 5395
-updated_at: '2026-12-07'
+updated_at: '2026-12-09'
 archived: false
 current_release:
   tag: maven-3.10.2
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 121
   2026-10: 152
   2026-11: 160
-  2026-12: 16
+  2026-12: 19

@@ -9,7 +9,7 @@ tags:
   - DNS - Servers
 source_code_url: https://github.com/coredns/coredns
 stargazers_count: 14492
-updated_at: '2026-12-07'
+updated_at: '2026-12-09'
 archived: false
 current_release:
   tag: v1.15.0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 82
   2026-10: 75
   2026-11: 57
-  2026-12: 22
+  2026-12: 24

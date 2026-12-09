@@ -8,12 +8,12 @@ platforms:
 tags:
   - Metrics & Metric Collection
 source_code_url: https://github.com/grafana/grafana
-stargazers_count: 78524
-updated_at: '2026-12-08'
+stargazers_count: 78558
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v13.3.2
-  published_at: '2026-11-24'
+  tag: v13.4.0
+  published_at: '2026-12-08'
 commit_history:
   2026-01: 750
   2026-02: 1021
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 1139
   2026-10: 1437
   2026-11: 1537
-  2026-12: 374
+  2026-12: 459
