@@ -8,12 +8,12 @@ platforms:
 tags:
   - Backups
 source_code_url: https://github.com/rclone/rclone
-stargazers_count: 61643
-updated_at: '2026-12-08'
+stargazers_count: 61705
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v1.76.0
-  published_at: '2026-11-06'
+  tag: v1.76.1
+  published_at: '2026-12-09'
 commit_history:
   2026-01: 65
   2026-02: 78
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 211
   2026-10: 251
   2026-11: 149
-  2026-12: 34
+  2026-12: 61

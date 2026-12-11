@@ -8,12 +8,12 @@ platforms:
 tags:
   - DNS - Servers
 source_code_url: https://github.com/NLnetLabs/unbound
-stargazers_count: 5129
-updated_at: '2026-12-01'
+stargazers_count: 5144
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: release-1.26.2
-  published_at: '2026-10-21'
+  tag: release-1.26.3
+  published_at: '2026-12-09'
 commit_history:
   2026-01: 24
   2026-02: 21
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 42
   2026-10: 45
   2026-11: 28
-  2026-12: 1
+  2026-12: 16

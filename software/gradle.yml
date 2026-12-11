@@ -9,12 +9,12 @@ platforms:
 tags:
   - Automation
 source_code_url: https://github.com/gradle/gradle
-stargazers_count: 18974
-updated_at: '2026-12-09'
+stargazers_count: 18979
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: v9.9.3
-  published_at: '2026-11-27'
+  tag: v9.9.4
+  published_at: '2026-12-10'
 commit_history:
   2026-01: 801
   2026-02: 674
@@ -25,6 +25,6 @@ commit_history:
   2026-07: 833
   2026-08: 563
   2026-09: 609
-  2026-10: 677
-  2026-11: 708
-  2026-12: 176
+  2026-10: 683
+  2026-11: 735
+  2026-12: 349

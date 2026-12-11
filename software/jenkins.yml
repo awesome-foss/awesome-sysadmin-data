@@ -8,12 +8,12 @@ platforms:
 tags:
   - Continuous Integration & Continuous Deployment
 source_code_url: https://github.com/jenkinsci/jenkins/
-stargazers_count: 26862
-updated_at: '2026-12-09'
+stargazers_count: 26867
+updated_at: '2026-12-11'
 archived: false
 current_release:
-  tag: jenkins-2.594
-  published_at: '2026-12-08'
+  tag: jenkins-2.592.1-rc
+  published_at: '2026-12-09'
 commit_history:
   2026-01: 97
   2026-02: 83
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 98
   2026-10: 107
   2026-11: 193
-  2026-12: 46
+  2026-12: 52

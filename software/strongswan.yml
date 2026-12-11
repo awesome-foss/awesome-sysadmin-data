@@ -8,8 +8,8 @@ platforms:
 tags:
   - VPN
 source_code_url: https://github.com/strongswan/strongswan
-stargazers_count: 3079
-updated_at: '2026-12-08'
+stargazers_count: 3081
+updated_at: '2026-12-09'
 archived: false
 current_release:
   tag: 6.2.0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 57
   2026-10: 70
   2026-11: 119
-  2026-12: 37
+  2026-12: 39

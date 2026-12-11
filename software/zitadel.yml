@@ -10,12 +10,12 @@ platforms:
 tags:
   - Identity Management - Tools and web interfaces
 source_code_url: https://github.com/zitadel/zitadel
-stargazers_count: 15745
-updated_at: '2026-12-08'
+stargazers_count: 15780
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v4.21.0
-  published_at: '2026-12-01'
+  tag: v4.22.0
+  published_at: '2026-12-09'
 commit_history:
   2026-01: 67
   2026-02: 100
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 36
   2026-10: 29
   2026-11: 49
-  2026-12: 17
+  2026-12: 21

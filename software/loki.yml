@@ -8,8 +8,8 @@ platforms:
 tags:
   - Log Management
 source_code_url: https://github.com/grafana/loki
-stargazers_count: 29576
-updated_at: '2026-12-08'
+stargazers_count: 29642
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: v4.0.0-rc.6
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 355
   2026-10: 620
   2026-11: 447
-  2026-12: 98
+  2026-12: 141

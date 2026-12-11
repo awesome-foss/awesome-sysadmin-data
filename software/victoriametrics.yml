@@ -8,8 +8,8 @@ platforms:
 tags:
   - Metrics & Metric Collection
 source_code_url: https://github.com/VictoriaMetrics/VictoriaMetrics
-stargazers_count: 18395
-updated_at: '2026-12-08'
+stargazers_count: 18413
+updated_at: '2026-12-10'
 archived: false
 current_release:
   tag: v1.158.0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 119
   2026-10: 116
   2026-11: 119
-  2026-12: 55
+  2026-12: 60
