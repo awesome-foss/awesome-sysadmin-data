@@ -1,0 +1,12 @@
+name: pkgly
+website_url: https://pkgly.dev/
+description: Package registry for hosting private packages and caching public registries.
+licenses:
+  - MIT
+platforms:
+  - Docker
+  - K8S
+  - Rust
+tags:
+  - Packaging
+source_code_url: https://github.com/kshcherban/pkgly
