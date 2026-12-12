@@ -8,7 +8,7 @@ platforms:
 tags:
   - IT Asset Management
 source_code_url: https://github.com/glpi-project/glpi
-stargazers_count: 6736
+stargazers_count: 6741
 updated_at: '2026-12-11'
 archived: false
 current_release:
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 335
   2026-10: 259
   2026-11: 181
-  2026-12: 107
+  2026-12: 109

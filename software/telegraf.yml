@@ -9,7 +9,7 @@ tags:
   - Metrics & Metric Collection
 source_code_url: https://github.com/influxdata/telegraf
 stargazers_count: 17952
-updated_at: '2026-12-10'
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: v1.40.4
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 177
   2026-10: 151
   2026-11: 186
-  2026-12: 90
+  2026-12: 91

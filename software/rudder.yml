@@ -8,8 +8,8 @@ platforms:
 tags:
   - Configuration Management
 source_code_url: https://github.com/Normation/rudder
-stargazers_count: 744
-updated_at: '2026-12-10'
+stargazers_count: 745
+updated_at: '2026-12-11'
 archived: false
 current_release:
   tag: 9.2.2
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 211
   2026-10: 263
   2026-11: 263
-  2026-12: 80
+  2026-12: 84

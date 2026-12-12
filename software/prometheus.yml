@@ -8,7 +8,7 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/prometheus/prometheus
-stargazers_count: 68518
+stargazers_count: 68406
 updated_at: '2026-12-11'
 archived: false
 current_release:
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 260
   2026-10: 402
   2026-11: 196
-  2026-12: 148
+  2026-12: 150
