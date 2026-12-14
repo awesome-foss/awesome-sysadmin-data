@@ -9,11 +9,11 @@ tags:
   - Continuous Integration & Continuous Deployment
 source_code_url: https://github.com/php-censor/php-censor
 stargazers_count: 685
-updated_at: '2026-12-12'
+updated_at: '2026-12-14'
 archived: false
 current_release:
-  tag: 2.1.9
-  published_at: '2026-12-10'
+  tag: 2.1.10
+  published_at: '2026-12-13'
 commit_history:
   2026-01: 0
   2026-02: 0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 70
-  2026-12: 44
+  2026-12: 73

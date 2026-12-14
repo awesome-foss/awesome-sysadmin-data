@@ -8,12 +8,12 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/healthchecks/healthchecks
-stargazers_count: 10611
-updated_at: '2026-12-11'
+stargazers_count: 10613
+updated_at: '2026-12-14'
 archived: false
 current_release:
-  tag: v5.0.3
-  published_at: '2026-10-27'
+  tag: v5.1
+  published_at: '2026-12-14'
 commit_history:
   2026-01: 28
   2026-02: 12
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 15
   2026-10: 55
   2026-11: 28
-  2026-12: 13
+  2026-12: 15
