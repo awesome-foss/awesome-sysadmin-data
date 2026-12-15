@@ -1,0 +1,10 @@
+name: Nightbell
+website_url: https://nightbell.app
+source_code_url: https://github.com/riveerxd/nightbell
+description: Android uptime monitor with no server or account. Polls HTTP, JSON health endpoints, Prometheus, Alertmanager, ping, TCP, UDP and IMAP locally and fires a full-screen alarm that breaks through Do Not Disturb.
+licenses:
+  - Apache-2.0
+platforms:
+  - Java
+tags:
+  - Monitoring & Status Pages
