@@ -8,12 +8,12 @@ platforms:
 tags:
   - Control Panels
 source_code_url: https://github.com/Froxlor/Froxlor/
-stargazers_count: 1754
+stargazers_count: 1755
 updated_at: '2026-11-29'
 archived: false
 current_release:
-  tag: 2.3.18
-  published_at: '2026-11-27'
+  tag: 2.3.19
+  published_at: '2026-12-16'
 commit_history:
   2026-01: 15
   2026-02: 19

@@ -9,12 +9,12 @@ platforms:
 tags:
   - Backups
 source_code_url: https://github.com/uroni/urbackup_backend
-stargazers_count: 969
+stargazers_count: 970
 updated_at: '2026-11-09'
 archived: false
 current_release:
-  tag: restore-cd-latest
-  published_at: '2026-11-09'
+  tag: 2.5.39
+  published_at: '2026-12-15'
 commit_history:
   2026-01: 2
   2026-02: 0

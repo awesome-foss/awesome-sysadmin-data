@@ -8,12 +8,12 @@ platforms:
 tags:
   - VPN
 source_code_url: https://github.com/sshuttle/sshuttle
-stargazers_count: 13711
-updated_at: '2026-12-15'
+stargazers_count: 13713
+updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: v2.0.0
-  published_at: '2026-09-28'
+  tag: v2.1.0
+  published_at: '2026-12-15'
 commit_history:
   2026-01: 5
   2026-02: 7
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 17
   2026-10: 39
   2026-11: 50
-  2026-12: 13
+  2026-12: 17

@@ -8,7 +8,7 @@ platforms:
 tags:
   - VPN
 source_code_url: https://github.com/OpenVPN/openvpn
-stargazers_count: 14967
+stargazers_count: 14973
 updated_at: '2026-12-15'
 archived: false
 current_release:
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 44
   2026-10: 67
   2026-11: 192
-  2026-12: 46
+  2026-12: 49
