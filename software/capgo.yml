@@ -1,0 +1,11 @@
+name: Capgo
+website_url: https://capgo.app
+source_code_url: https://github.com/Cap-go/capgo.app
+description: Live update server and console for Capacitor apps. Push web bundle updates to iOS, Android and Electron apps with channels, staged rollouts, encryption and rollback (alternative to Ionic Appflow, CodePush).
+licenses:
+  - AGPL-3.0
+platforms:
+  - Docker
+tags:
+  - Deployment Automation
+related_software_url: https://github.com/Cap-go/capacitor-updater
