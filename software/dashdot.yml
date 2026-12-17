@@ -10,12 +10,12 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/MauriceNino/dashdot
 demo_url: https://dash.mauz.dev/
-stargazers_count: 3758
-updated_at: '2026-12-14'
+stargazers_count: 3753
+updated_at: '2026-12-16'
 archived: false
 current_release:
-  tag: v6.3.4
-  published_at: '2026-03-03'
+  tag: v7.0.0
+  published_at: '2026-12-16'
 commit_history:
   2026-01: 57
   2026-02: 36
@@ -28,4 +28,4 @@ commit_history:
   2026-09: 0
   2026-10: 2
   2026-11: 25
-  2026-12: 36
+  2026-12: 44

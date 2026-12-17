@@ -8,8 +8,8 @@ platforms:
 tags:
   - Continuous Integration & Continuous Deployment
 source_code_url: https://github.com/harness/harness
-stargazers_count: 39109
-updated_at: '2026-12-15'
+stargazers_count: 39114
+updated_at: '2026-12-16'
 archived: false
 current_release:
   tag: v2.28.3
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 23
   2026-10: 54
   2026-11: 71
-  2026-12: 23
+  2026-12: 24

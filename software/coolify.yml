@@ -8,7 +8,7 @@ platforms:
 tags:
   - PaaS
 source_code_url: https://github.com/coollabsio/coolify
-stargazers_count: 68358
+stargazers_count: 68388
 updated_at: '2026-12-16'
 archived: false
 current_release:
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 578
   2026-10: 978
   2026-11: 620
-  2026-12: 149
+  2026-12: 152
