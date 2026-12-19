@@ -11,7 +11,7 @@ tags:
 source_code_url: https://github.com/openITCOCKPIT/openITCOCKPIT
 demo_url: https://demo.openitcockpit.io/
 stargazers_count: 409
-updated_at: '2026-12-17'
+updated_at: '2026-12-18'
 archived: false
 current_release:
   tag: openITCOCKPIT-5.10.1
@@ -27,5 +27,5 @@ commit_history:
   2026-08: 111
   2026-09: 169
   2026-10: 94
-  2026-11: 75
-  2026-12: 79
+  2026-11: 91
+  2026-12: 105

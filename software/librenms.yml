@@ -8,12 +8,12 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/librenms/librenms
-stargazers_count: 5070
-updated_at: '2026-12-17'
+stargazers_count: 5071
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: 26.12.1
-  published_at: '2026-12-16'
+  tag: 26.12.2
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 186
   2026-02: 113
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 195
   2026-10: 302
   2026-11: 304
-  2026-12: 210
+  2026-12: 212

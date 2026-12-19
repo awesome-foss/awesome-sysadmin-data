@@ -8,12 +8,12 @@ platforms:
 tags:
   - Software Containers
 source_code_url: https://github.com/lxc/incus
-stargazers_count: 6941
-updated_at: '2026-12-17'
+stargazers_count: 6947
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: v7.7.0
-  published_at: '2026-11-27'
+  tag: v7.8.0
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 134
   2026-02: 265
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 490
   2026-10: 630
   2026-11: 1047
-  2026-12: 381
+  2026-12: 733

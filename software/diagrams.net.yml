@@ -9,12 +9,12 @@ platforms:
 tags:
   - Diagramming
 source_code_url: https://github.com/jgraph/drawio
-stargazers_count: 9946
-updated_at: '2026-12-14'
+stargazers_count: 9954
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: v32.8.8
-  published_at: '2026-12-14'
+  tag: v33.0.3
+  published_at: '2026-12-18'
 commit_history:
   2026-01: 6
   2026-02: 2
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 8
   2026-10: 11
   2026-11: 4
-  2026-12: 4
+  2026-12: 6
