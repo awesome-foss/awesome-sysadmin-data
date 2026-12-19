@@ -1,5 +1,5 @@
 name: Rsnapshot
-website_url: https://rsnapshot.org/
+website_url: https://github.com/rsnapshot/rsnapshot
 description: Filesystem snapshot utility based on rsync.
 licenses:
   - GPL-2.0
