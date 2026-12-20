@@ -10,11 +10,11 @@ tags:
 source_code_url: https://github.com/kuvasz-uptime/kuvasz
 demo_url: https://kuvasz-uptime.dev/demo/
 stargazers_count: 769
-updated_at: '2026-12-17'
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: 4.10.1
-  published_at: '2026-12-17'
+  tag: 4.11.0
+  published_at: '2026-12-19'
 commit_history:
   2026-01: 13
   2026-02: 10
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 26
   2026-10: 44
   2026-11: 22
-  2026-12: 17
+  2026-12: 20

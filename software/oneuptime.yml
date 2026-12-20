@@ -9,7 +9,7 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/oneuptime/oneuptime
 stargazers_count: 7900
-updated_at: '2026-12-19'
+updated_at: '2026-12-20'
 archived: false
 current_release:
   tag: 18.7.6
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 2548
   2026-10: 12588
   2026-11: 20882
-  2026-12: 5652
+  2026-12: 5896

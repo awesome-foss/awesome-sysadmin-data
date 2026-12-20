@@ -9,12 +9,12 @@ platforms:
 tags:
   - DNS - Control Panels & Domain Management
 source_code_url: https://github.com/DNSControl/dnscontrol
-stargazers_count: 4035
-updated_at: '2026-12-18'
+stargazers_count: 4038
+updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: v5.12.0
-  published_at: '2026-12-08'
+  tag: v5.13.0
+  published_at: '2026-12-19'
 commit_history:
   2026-01: 56
   2026-02: 60
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 87
   2026-10: 76
   2026-11: 73
-  2026-12: 66
+  2026-12: 75
