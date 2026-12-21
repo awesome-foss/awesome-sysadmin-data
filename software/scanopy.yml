@@ -10,3 +10,13 @@ platforms:
 tags:
   - Diagramming
 demo_url: https://demo.scanopy.net
+stargazers_count: 6112
+updated_at: '2026-12-20'
+archived: false
+current_release:
+  tag: v0.20.6
+  published_at: '2026-12-20'
+commit_history:
+  2026-10: 1639
+  2026-11: 641
+  2026-12: 887

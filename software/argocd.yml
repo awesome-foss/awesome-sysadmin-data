@@ -8,8 +8,8 @@ platforms:
 tags:
   - Continuous Integration & Continuous Deployment
 source_code_url: https://github.com/argoproj/argo-cd
-stargazers_count: 24850
-updated_at: '2026-12-19'
+stargazers_count: 24858
+updated_at: '2026-12-20'
 archived: false
 current_release:
   tag: v3.7.0-rc1
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 248
   2026-10: 272
   2026-11: 248
-  2026-12: 221
+  2026-12: 226

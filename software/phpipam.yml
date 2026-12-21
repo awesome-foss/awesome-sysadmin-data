@@ -9,11 +9,11 @@ tags:
   - Network Configuration Management
 source_code_url: https://github.com/phpipam/phpipam
 stargazers_count: 2845
-updated_at: '2026-12-15'
+updated_at: '2026-12-20'
 archived: false
 current_release:
-  tag: v1.9.4
-  published_at: '2026-12-13'
+  tag: v1.9.5
+  published_at: '2026-12-20'
 commit_history:
   2026-01: 0
   2026-02: 3
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 28
   2026-10: 28
   2026-11: 41
-  2026-12: 28
+  2026-12: 35

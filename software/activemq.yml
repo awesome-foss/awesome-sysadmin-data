@@ -12,8 +12,8 @@ stargazers_count: 2462
 updated_at: '2026-12-19'
 archived: false
 current_release:
-  tag: activemq-6.4.0
-  published_at: '2026-10-22'
+  tag: activemq-6.4.1
+  published_at: '2026-12-20'
 commit_history:
   2026-01: 57
   2026-02: 64
