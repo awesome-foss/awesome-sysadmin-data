@@ -8,12 +8,12 @@ platforms:
 tags:
   - Identity Management - Single Sign-On (SSO)
 source_code_url: https://github.com/keycloak/keycloak
-stargazers_count: 38473
-updated_at: '2026-12-19'
+stargazers_count: 38492
+updated_at: '2026-12-21'
 archived: false
 current_release:
-  tag: nightly
-  published_at: '2022-09-27'
+  tag: 26.8.4
+  published_at: '2026-12-21'
 commit_history:
   2026-01: 227
   2026-02: 233
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 433
   2026-10: 295
   2026-11: 244
-  2026-12: 208
+  2026-12: 218

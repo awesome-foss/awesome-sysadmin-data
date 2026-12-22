@@ -8,8 +8,8 @@ platforms:
 tags:
   - Software Containers
 source_code_url: https://github.com/podman-container-tools/podman
-stargazers_count: 33552
-updated_at: '2026-12-19'
+stargazers_count: 33563
+updated_at: '2026-12-21'
 archived: false
 current_release:
   tag: v6.2.1
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 255
   2026-10: 267
   2026-11: 309
-  2026-12: 165
+  2026-12: 177

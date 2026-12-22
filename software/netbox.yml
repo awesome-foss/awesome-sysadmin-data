@@ -9,8 +9,8 @@ tags:
   - Configuration Management Database
 source_code_url: https://github.com/netbox-community/netbox
 demo_url: https://demo.netbox.dev/
-stargazers_count: 22156
-updated_at: '2026-12-18'
+stargazers_count: 22168
+updated_at: '2026-12-21'
 archived: false
 current_release:
   tag: v4.8.0-beta1
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 71
   2026-10: 144
   2026-11: 130
-  2026-12: 71
+  2026-12: 73

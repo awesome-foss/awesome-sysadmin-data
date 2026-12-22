@@ -8,8 +8,8 @@ platforms:
 tags:
   - Editors
 source_code_url: https://github.com/micro-editor/micro
-stargazers_count: 30136
-updated_at: '2026-12-17'
+stargazers_count: 30140
+updated_at: '2026-12-21'
 archived: false
 current_release:
   tag: nightly
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 13
   2026-10: 3
   2026-11: 18
-  2026-12: 5
+  2026-12: 6
