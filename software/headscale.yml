@@ -8,12 +8,12 @@ platforms:
 tags:
   - VPN
 source_code_url: https://github.com/juanfont/headscale
-stargazers_count: 47163
-updated_at: '2026-12-21'
+stargazers_count: 47213
+updated_at: '2026-12-22'
 archived: false
 current_release:
-  tag: v0.30.0-alpha.1
-  published_at: '2026-12-17'
+  tag: v0.30.0-beta.1
+  published_at: '2026-12-22'
 commit_history:
   2026-01: 75
   2026-02: 123
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 171
   2026-10: 216
   2026-11: 548
-  2026-12: 458
+  2026-12: 467
