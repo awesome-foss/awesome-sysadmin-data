@@ -8,8 +8,8 @@ platforms:
 tags:
   - Backups
 source_code_url: https://github.com/databasus/databasus
-stargazers_count: 9501
-updated_at: '2026-12-21'
+stargazers_count: 9506
+updated_at: '2026-12-24'
 archived: false
 current_release:
   tag: v3.84.0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 79
   2026-10: 149
   2026-11: 363
-  2026-12: 285
+  2026-12: 319

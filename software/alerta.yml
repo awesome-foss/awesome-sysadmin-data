@@ -9,11 +9,11 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/alerta/alerta
 stargazers_count: 2539
-updated_at: '2026-12-22'
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v9.2.0
-  published_at: '2026-12-20'
+  tag: v9.3.0
+  published_at: '2026-12-23'
 commit_history:
   2026-01: 0
   2026-02: 0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 0
-  2026-12: 52
+  2026-12: 54
