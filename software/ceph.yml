@@ -8,8 +8,8 @@ platforms:
 tags:
   - Distributed Filesystems
 source_code_url: https://github.com/ceph/ceph
-stargazers_count: 17360
-updated_at: '2026-12-24'
+stargazers_count: 17363
+updated_at: '2026-12-25'
 archived: false
 commit_history:
   2026-01: 399
@@ -23,4 +23,4 @@ commit_history:
   2026-09: 1133
   2026-10: 1471
   2026-11: 1487
-  2026-12: 1129
+  2026-12: 1145

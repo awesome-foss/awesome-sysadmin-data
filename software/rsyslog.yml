@@ -8,8 +8,8 @@ platforms:
 tags:
   - Log Management
 source_code_url: https://github.com/rsyslog/rsyslog
-stargazers_count: 2360
-updated_at: '2026-12-24'
+stargazers_count: 2361
+updated_at: '2026-12-25'
 archived: false
 current_release:
   tag: v8.2612.1
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 205
   2026-10: 342
   2026-11: 566
-  2026-12: 505
+  2026-12: 512

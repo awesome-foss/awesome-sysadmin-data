@@ -8,8 +8,8 @@ platforms:
 tags:
   - Software Containers
 source_code_url: https://github.com/systemd/systemd
-stargazers_count: 17171
-updated_at: '2026-12-24'
+stargazers_count: 17175
+updated_at: '2026-12-25'
 archived: false
 current_release:
   tag: v259.12
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 352
   2026-10: 1441
   2026-11: 1759
-  2026-12: 778
+  2026-12: 798
