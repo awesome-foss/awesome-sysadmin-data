@@ -1,0 +1,11 @@
+name: Clamshell
+website_url: https://github.com/vidde7/clamshell
+description: Windows 11 laptop Server/User mode controller, web control panel, live system telemetry, Docker/WSL2 and service management, and optional MCP server.
+licenses:
+  - MIT
+platforms:
+  - Rust
+tags:
+  - Control Panels
+  - Monitoring & Status Pages
+source_code_url: https://github.com/vidde7/clamshell
