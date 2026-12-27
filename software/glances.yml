@@ -9,7 +9,7 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/nicolargo/glances
 stargazers_count: 34140
-updated_at: '2026-12-25'
+updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: v5.0.1
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 223
   2026-10: 275
   2026-11: 137
-  2026-12: 212
+  2026-12: 253

@@ -8,12 +8,12 @@ platforms:
 tags:
   - Backups
 source_code_url: https://github.com/duplicati/duplicati
-stargazers_count: 15371
-updated_at: '2026-12-25'
+stargazers_count: 15372
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v2.4.2.101_canary_2026-12-18
-  published_at: '2026-12-18'
+  tag: v2.4.2.102_canary_2026-12-26
+  published_at: '2026-12-26'
 commit_history:
   2026-01: 205
   2026-02: 351
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 289
   2026-10: 526
   2026-11: 886
-  2026-12: 978
+  2026-12: 1032

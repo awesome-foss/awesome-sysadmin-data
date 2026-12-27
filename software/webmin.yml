@@ -8,12 +8,12 @@ platforms:
 tags:
   - Control Panels
 source_code_url: https://github.com/webmin/webmin
-stargazers_count: 6218
+stargazers_count: 6221
 updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: '2.680'
-  published_at: '2026-11-28'
+  tag: '2.690'
+  published_at: '2026-12-26'
 commit_history:
   2026-01: 66
   2026-02: 75
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 137
   2026-10: 260
   2026-11: 662
-  2026-12: 255
+  2026-12: 257

@@ -10,7 +10,7 @@ tags:
   - Configuration Management
 source_code_url: https://github.com/OpenVoxProject/openvox
 stargazers_count: 225
-updated_at: '2026-12-22'
+updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: 9.5.0
@@ -25,6 +25,6 @@ commit_history:
   2026-07: 126
   2026-08: 88
   2026-09: 79
-  2026-10: 59
-  2026-11: 94
-  2026-12: 43
+  2026-10: 65
+  2026-11: 97
+  2026-12: 55
