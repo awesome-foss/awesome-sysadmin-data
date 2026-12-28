@@ -10,14 +10,13 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/openITCOCKPIT/openITCOCKPIT
 demo_url: https://demo.openitcockpit.io/
-stargazers_count: 408
-updated_at: '2026-11-09'
+stargazers_count: 410
+updated_at: '2026-12-18'
 archived: false
 current_release:
-  tag: openITCOCKPIT-5.9.0
-  published_at: '2026-10-22'
+  tag: openITCOCKPIT-5.10.1
+  published_at: '2026-11-27'
 commit_history:
-  2025-12: 55
   2026-01: 150
   2026-02: 82
   2026-03: 52
@@ -27,5 +26,6 @@ commit_history:
   2026-07: 43
   2026-08: 111
   2026-09: 169
-  2026-10: 89
-  2026-11: 33
+  2026-10: 94
+  2026-11: 91
+  2026-12: 105

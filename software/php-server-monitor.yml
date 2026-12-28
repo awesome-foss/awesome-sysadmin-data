@@ -8,14 +8,13 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/phpservermon/phpservermon
-stargazers_count: 2189
+stargazers_count: 2188
 updated_at: '2025-04-23'
 archived: false
 current_release:
   tag: v3.5.2
   published_at: '2020-08-12'
 commit_history:
-  2025-12: 0
   2026-01: 0
   2026-02: 0
   2026-03: 0
@@ -27,3 +26,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 0
+  2026-12: 0

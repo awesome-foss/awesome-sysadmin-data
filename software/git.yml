@@ -8,11 +8,10 @@ platforms:
 tags:
   - Version control
 source_code_url: https://github.com/git/git
-stargazers_count: 64309
-updated_at: '2026-11-13'
+stargazers_count: 64974
+updated_at: '2026-12-25'
 archived: false
 commit_history:
-  2025-12: 211
   2026-01: 308
   2026-02: 363
   2026-03: 445
@@ -22,5 +21,6 @@ commit_history:
   2026-07: 411
   2026-08: 278
   2026-09: 262
-  2026-10: 446
-  2026-11: 98
+  2026-10: 475
+  2026-11: 312
+  2026-12: 182

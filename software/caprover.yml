@@ -10,14 +10,13 @@ tags:
   - PaaS
 source_code_url: https://github.com/caprover/caprover
 demo_url: https://captain.server.demo.caprover.com/#/login
-stargazers_count: 15206
-updated_at: '2026-11-14'
+stargazers_count: 15224
+updated_at: '2026-12-21'
 archived: false
 current_release:
-  tag: v1.16.0
-  published_at: '2026-11-03'
+  tag: v1.17.0
+  published_at: '2026-12-12'
 commit_history:
-  2025-12: 7
   2026-01: 4
   2026-02: 0
   2026-03: 0
@@ -28,4 +27,5 @@ commit_history:
   2026-08: 58
   2026-09: 91
   2026-10: 69
-  2026-11: 16
+  2026-11: 46
+  2026-12: 34

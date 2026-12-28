@@ -8,9 +8,9 @@ platforms:
 tags:
   - VPN
 source_code_url: https://gitlab.com/openconnect/ocserv
-stargazers_count: 370
-updated_at: '2026-11-12'
+stargazers_count: 373
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: 1.6.0
-  published_at: '2026-10-16'
+  tag: 1.6.1
+  published_at: '2026-12-05'

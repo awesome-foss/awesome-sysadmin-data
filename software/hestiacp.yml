@@ -11,14 +11,13 @@ tags:
   - Control Panels
 source_code_url: https://github.com/hestiacp/hestiacp
 demo_url: https://demo.hestiacp.com:8083/login/
-stargazers_count: 4573
-updated_at: '2026-11-13'
+stargazers_count: 4634
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: 1.10.7
-  published_at: '2026-11-13'
+  tag: 1.10.11
+  published_at: '2026-12-17'
 commit_history:
-  2025-12: 13
   2026-01: 18
   2026-02: 2
   2026-03: 34
@@ -29,4 +28,5 @@ commit_history:
   2026-08: 116
   2026-09: 68
   2026-10: 112
-  2026-11: 108
+  2026-11: 199
+  2026-12: 113

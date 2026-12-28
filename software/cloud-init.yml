@@ -9,14 +9,13 @@ platforms:
 tags:
   - Configuration Management
 source_code_url: https://github.com/canonical/cloud-init
-stargazers_count: 3866
-updated_at: '2026-11-13'
+stargazers_count: 3909
+updated_at: '2026-12-17'
 archived: false
 current_release:
-  tag: '26.2'
-  published_at: '2026-07-29'
+  tag: 26.2.1
+  published_at: '2026-12-10'
 commit_history:
-  2025-12: 19
   2026-01: 54
   2026-02: 34
   2026-03: 17
@@ -27,4 +26,5 @@ commit_history:
   2026-08: 23
   2026-09: 26
   2026-10: 22
-  2026-11: 16
+  2026-11: 23
+  2026-12: 17

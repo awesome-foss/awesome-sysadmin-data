@@ -9,14 +9,13 @@ platforms:
 tags:
   - Time Servers
 source_code_url: https://github.com/int08h/roughenough
-stargazers_count: 148
-updated_at: '2026-10-17'
+stargazers_count: 154
+updated_at: '2026-12-25'
 archived: false
 current_release:
   tag: 2.2.0
   published_at: '2026-10-12'
 commit_history:
-  2025-12: 5
   2026-01: 7
   2026-02: 1
   2026-03: 1
@@ -28,3 +27,4 @@ commit_history:
   2026-09: 3
   2026-10: 91
   2026-11: 0
+  2026-12: 21

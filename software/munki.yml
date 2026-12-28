@@ -8,14 +8,13 @@ platforms:
 tags:
   - Deployment Automation
 source_code_url: https://github.com/munki/munki
-stargazers_count: 3484
-updated_at: '2026-10-30'
+stargazers_count: 3497
+updated_at: '2026-12-17'
 archived: false
 current_release:
-  tag: v7.4.1
-  published_at: '2026-10-30'
+  tag: v7.4.3
+  published_at: '2026-12-17'
 commit_history:
-  2025-12: 38
   2026-01: 63
   2026-02: 64
   2026-03: 118
@@ -25,5 +24,6 @@ commit_history:
   2026-07: 3
   2026-08: 57
   2026-09: 15
-  2026-10: 34
-  2026-11: 0
+  2026-10: 35
+  2026-11: 10
+  2026-12: 3
