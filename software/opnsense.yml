@@ -9,3 +9,4 @@ platforms:
 tags:
   - Router
 source_code_url: https://github.com/opnsense
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/opnsense.webp

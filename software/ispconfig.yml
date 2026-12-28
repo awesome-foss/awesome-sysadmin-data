@@ -8,3 +8,4 @@ platforms:
 tags:
   - Control Panels
 source_code_url: https://git.ispconfig.org/ispconfig/ispconfig3
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ispconfig.webp

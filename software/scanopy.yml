@@ -1,6 +1,7 @@
 name: Scanopy
 website_url: https://scanopy.net
 source_code_url: https://github.com/scanopy/scanopy
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/scanopy.webp
 description: Automated network documentation tool that discovers hosts, services and topology via SNMP, LLDP, CDP and ARP, and generates interactive network diagrams (physical, logical, workloads, applications).
 licenses:
   - AGPL-3.0

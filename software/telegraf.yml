@@ -8,6 +8,7 @@ platforms:
 tags:
   - Metrics & Metric Collection
 source_code_url: https://github.com/influxdata/telegraf
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/telegraf.webp
 stargazers_count: 17974
 updated_at: '2026-12-15'
 archived: false

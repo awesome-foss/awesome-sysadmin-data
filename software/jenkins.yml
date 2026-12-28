@@ -8,6 +8,7 @@ platforms:
 tags:
   - Continuous Integration & Continuous Deployment
 source_code_url: https://github.com/jenkinsci/jenkins/
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jenkins.webp
 stargazers_count: 26873
 updated_at: '2026-12-28'
 archived: false

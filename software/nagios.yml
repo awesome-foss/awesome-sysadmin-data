@@ -8,6 +8,7 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/NagiosEnterprises/nagioscore
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nagios.webp
 stargazers_count: 2078
 updated_at: '2026-12-09'
 archived: false

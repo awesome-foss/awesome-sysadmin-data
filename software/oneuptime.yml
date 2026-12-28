@@ -8,6 +8,7 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/oneuptime/oneuptime
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/oneuptime.webp
 stargazers_count: 7926
 updated_at: '2026-12-28'
 archived: false

@@ -8,6 +8,7 @@ platforms:
 tags:
   - DNS - Servers
 source_code_url: https://github.com/coredns/coredns
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/coredns.png
 stargazers_count: 14542
 updated_at: '2026-12-28'
 archived: false

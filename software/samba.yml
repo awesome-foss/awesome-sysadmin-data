@@ -8,3 +8,4 @@ platforms:
 tags:
   - Identity Management - Tools and web interfaces
 source_code_url: https://download.samba.org/pub/samba/
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/samba-server.webp

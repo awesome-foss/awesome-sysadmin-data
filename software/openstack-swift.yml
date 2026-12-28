@@ -8,3 +8,4 @@ platforms:
 tags:
   - Distributed Filesystems
 source_code_url: https://opendev.org/openstack/swift
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openstack.webp

@@ -8,3 +8,4 @@ platforms:
 tags:
   - VPN
 source_code_url: https://www.wireguard.com/repositories/
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wireguard.webp

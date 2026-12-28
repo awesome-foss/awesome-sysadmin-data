@@ -8,6 +8,7 @@ platforms:
 tags:
   - Distributed Filesystems
 source_code_url: https://github.com/ceph/ceph
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ceph.webp
 stargazers_count: 17368
 updated_at: '2026-12-28'
 archived: false

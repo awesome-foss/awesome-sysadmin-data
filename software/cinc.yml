@@ -8,3 +8,4 @@ platforms:
 tags:
   - Configuration Management
 source_code_url: https://gitlab.com/cinc-project/upstream/chef
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cinc.webp

@@ -8,6 +8,7 @@ platforms:
 tags:
   - Backups
 source_code_url: https://github.com/restic/restic
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/restic.webp
 stargazers_count: 38295
 updated_at: '2026-12-27'
 archived: false

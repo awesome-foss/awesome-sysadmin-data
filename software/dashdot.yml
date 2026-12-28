@@ -9,6 +9,7 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/MauriceNino/dashdot
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dashdot.webp
 demo_url: https://dash.mauz.dev/
 stargazers_count: 3769
 updated_at: '2026-12-21'

@@ -8,6 +8,7 @@ platforms:
 tags:
   - Virtualization
 source_code_url: https://github.com/hashicorp/packer
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/hashicorp-packer.webp
 stargazers_count: 15863
 updated_at: '2026-11-26'
 archived: false

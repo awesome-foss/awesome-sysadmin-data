@@ -8,6 +8,7 @@ platforms:
 tags:
   - Log Management
 source_code_url: https://github.com/grafana/loki
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/loki.webp
 stargazers_count: 29694
 updated_at: '2026-12-24'
 archived: false
