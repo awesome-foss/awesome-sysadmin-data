@@ -8,12 +8,12 @@ platforms:
 tags:
   - Distributed Filesystems
 source_code_url: https://github.com/moosefs/moosefs
-stargazers_count: 2018
-updated_at: '2026-05-18'
+stargazers_count: 2019
+updated_at: '2026-12-28'
 archived: false
 current_release:
-  tag: v4.59.2
-  published_at: '2026-05-18'
+  tag: v4.59.3
+  published_at: '2026-12-28'
 commit_history:
   2026-01: 0
   2026-02: 0
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 0
   2026-10: 0
   2026-11: 0
-  2026-12: 0
+  2026-12: 35
