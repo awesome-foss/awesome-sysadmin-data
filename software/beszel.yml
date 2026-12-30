@@ -8,12 +8,12 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/henrygd/beszel
-stargazers_count: 28496
-updated_at: '2026-12-28'
+stargazers_count: 28518
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: v0.21.2
-  published_at: '2026-11-12'
+  tag: v0.22.0
+  published_at: '2026-12-29'
 commit_history:
   2026-01: 59
   2026-02: 52
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 165
   2026-10: 117
   2026-11: 93
-  2026-12: 132
+  2026-12: 136
