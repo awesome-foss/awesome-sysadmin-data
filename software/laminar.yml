@@ -9,7 +9,7 @@ tags:
   - Continuous Integration & Continuous Deployment
 source_code_url: https://github.com/ohwgiles/laminar
 stargazers_count: 371
-updated_at: '2026-12-23'
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: '1.4'
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 2
   2026-10: 1
   2026-11: 1
-  2026-12: 4
+  2026-12: 8

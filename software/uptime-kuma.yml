@@ -9,12 +9,12 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/louislam/uptime-kuma
 demo_url: https://demo.kuma.pet/start-demo
-stargazers_count: 96074
-updated_at: '2026-12-27'
+stargazers_count: 96113
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: 3.0.0-beta.4
-  published_at: '2026-12-01'
+  tag: 2.5.14
+  published_at: '2026-12-30'
 commit_history:
   2026-01: 464
   2026-02: 118
@@ -27,4 +27,4 @@ commit_history:
   2026-09: 57
   2026-10: 116
   2026-11: 108
-  2026-12: 58
+  2026-12: 59

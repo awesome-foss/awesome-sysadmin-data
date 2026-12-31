@@ -9,11 +9,11 @@ tags:
   - Backups
 source_code_url: https://github.com/EnterpriseDB/barman
 stargazers_count: 3293
-updated_at: '2026-11-17'
+updated_at: '2026-12-24'
 archived: false
 current_release:
-  tag: release/3.21.0
-  published_at: '2026-11-18'
+  tag: release/3.21.1
+  published_at: '2026-12-30'
 commit_history:
   2026-01: 48
   2026-02: 62
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 30
   2026-10: 54
   2026-11: 46
-  2026-12: 0
+  2026-12: 31

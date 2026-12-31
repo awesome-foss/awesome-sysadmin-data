@@ -9,7 +9,7 @@ tags:
   - Deployment Automation
 source_code_url: https://github.com/genesis-community/genesis
 stargazers_count: 64
-updated_at: '2026-12-19'
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v3.0.14
@@ -26,4 +26,4 @@ commit_history:
   2026-09: 0
   2026-10: 280
   2026-11: 275
-  2026-12: 104
+  2026-12: 108
