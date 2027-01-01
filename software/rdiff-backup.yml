@@ -15,7 +15,6 @@ current_release:
   tag: weekly
   published_at: '2023-07-01'
 commit_history:
-  2026-01: 0
   2026-02: 3
   2026-03: 8
   2026-04: 6
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 2
   2026-11: 5
   2026-12: 6
+  2027-01: 0

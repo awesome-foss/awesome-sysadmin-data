@@ -8,14 +8,13 @@ platforms:
 tags:
   - Automation
 source_code_url: https://github.com/bazelbuild/bazel/
-stargazers_count: 26276
+stargazers_count: 26275
 updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: 10.0.0rc5
   published_at: '2026-12-23'
 commit_history:
-  2026-01: 193
   2026-02: 249
   2026-03: 222
   2026-04: 244
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 486
   2026-11: 531
   2026-12: 451
+  2027-01: 0

@@ -10,8 +10,8 @@ platforms:
   - Go
 tags:
   - Backups
-stargazers_count: 2518
-updated_at: '2026-12-30'
+stargazers_count: 2519
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v1.1.9-rc.2
@@ -21,4 +21,5 @@ commit_history:
   2026-09: 63
   2026-10: 389
   2026-11: 227
-  2026-12: 267
+  2026-12: 269
+  2027-01: 0

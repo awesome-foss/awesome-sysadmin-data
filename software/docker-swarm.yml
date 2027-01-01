@@ -8,14 +8,13 @@ platforms:
 tags:
   - Software Containers
 source_code_url: https://github.com/moby/swarmkit
-stargazers_count: 3664
+stargazers_count: 3663
 updated_at: '2026-12-17'
 archived: false
 current_release:
   tag: v2.1.2
   published_at: '2026-04-23'
 commit_history:
-  2026-01: 0
   2026-02: 0
   2026-03: 0
   2026-04: 4
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 12
   2026-11: 5
   2026-12: 1
+  2027-01: 0

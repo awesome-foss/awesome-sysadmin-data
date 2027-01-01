@@ -8,14 +8,13 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/naemon/naemon-core
-stargazers_count: 174
+stargazers_count: 175
 updated_at: '2026-12-23'
 archived: false
 current_release:
   tag: v1.6.0
   published_at: '2026-11-16'
 commit_history:
-  2026-01: 9
   2026-02: 12
   2026-03: 7
   2026-04: 0
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 20
   2026-11: 15
   2026-12: 24
+  2027-01: 0

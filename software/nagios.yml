@@ -15,7 +15,6 @@ current_release:
   tag: nagios-4.5.15
   published_at: '2026-12-09'
 commit_history:
-  2026-01: 3
   2026-02: 7
   2026-03: 2
   2026-04: 13
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 33
   2026-11: 4
   2026-12: 11
+  2027-01: 0

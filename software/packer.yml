@@ -8,14 +8,13 @@ platforms:
 tags:
   - Virtualization
 source_code_url: https://github.com/hashicorp/packer
-stargazers_count: 15863
+stargazers_count: 15861
 updated_at: '2026-11-26'
 archived: false
 current_release:
   tag: nightly
   published_at: '2022-03-10'
 commit_history:
-  2026-01: 4
   2026-02: 6
   2026-03: 21
   2026-04: 19
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 9
   2026-11: 16
   2026-12: 0
+  2027-01: 0

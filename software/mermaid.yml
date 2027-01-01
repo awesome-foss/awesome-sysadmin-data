@@ -9,11 +9,10 @@ platforms:
 tags:
   - Diagramming
 source_code_url: https://github.com/mermaid-js/mermaid-live-editor
-stargazers_count: 6974
+stargazers_count: 6975
 updated_at: '2026-12-29'
 archived: false
 commit_history:
-  2026-01: 11
   2026-02: 18
   2026-03: 25
   2026-04: 22
@@ -25,3 +24,4 @@ commit_history:
   2026-10: 24
   2026-11: 92
   2026-12: 87
+  2027-01: 0

@@ -8,14 +8,13 @@ platforms:
 tags:
   - Network Configuration Management
 source_code_url: https://github.com/ytti/oxidized
-stargazers_count: 3729
+stargazers_count: 3733
 updated_at: '2026-12-18'
 archived: false
 current_release:
   tag: 1.0.0
   published_at: '2026-12-18'
 commit_history:
-  2026-01: 27
   2026-02: 39
   2026-03: 76
   2026-04: 28
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 68
   2026-11: 94
   2026-12: 145
+  2027-01: 0
