@@ -9,14 +9,13 @@ tags:
   - Software Containers
 source_code_url: https://github.com/portainer/portainer
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/portainer.webp
-stargazers_count: 39084
+stargazers_count: 39090
 updated_at: '2026-12-22'
 archived: false
 current_release:
   tag: 2.45.6
   published_at: '2026-12-17'
 commit_history:
-  2026-01: 71
   2026-02: 61
   2026-03: 90
   2026-04: 108
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 25
   2026-11: 42
   2026-12: 71
+  2027-01: 0

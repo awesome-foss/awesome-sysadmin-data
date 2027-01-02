@@ -10,11 +10,10 @@ tags:
   - Diagramming
 source_code_url: https://github.com/mermaid-js/mermaid-live-editor
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mermaid.webp
-stargazers_count: 6969
-updated_at: '2026-12-25'
+stargazers_count: 6975
+updated_at: '2026-12-29'
 archived: false
 commit_history:
-  2026-01: 11
   2026-02: 18
   2026-03: 25
   2026-04: 22
@@ -25,4 +24,5 @@ commit_history:
   2026-09: 41
   2026-10: 24
   2026-11: 92
-  2026-12: 74
+  2026-12: 87
+  2027-01: 0

@@ -9,13 +9,12 @@ tags:
   - Build and software organization tools
 source_code_url: https://github.com/easybuilders/easybuild-easyconfigs
 stargazers_count: 450
-updated_at: '2026-12-23'
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: easybuild-easyconfigs-v5.4.2
   published_at: '2026-10-30'
 commit_history:
-  2026-01: 518
   2026-02: 822
   2026-03: 610
   2026-04: 472
@@ -24,6 +23,7 @@ commit_history:
   2026-07: 323
   2026-08: 703
   2026-09: 588
-  2026-10: 733
-  2026-11: 442
-  2026-12: 361
+  2026-10: 736
+  2026-11: 448
+  2026-12: 402
+  2027-01: 0

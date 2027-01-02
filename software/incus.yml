@@ -9,14 +9,13 @@ tags:
   - Software Containers
 source_code_url: https://github.com/lxc/incus
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/incus.webp
-stargazers_count: 7022
-updated_at: '2026-12-28'
+stargazers_count: 7052
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v7.8.0
   published_at: '2026-12-18'
 commit_history:
-  2026-01: 134
   2026-02: 265
   2026-03: 619
   2026-04: 513
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 490
   2026-10: 630
   2026-11: 1047
-  2026-12: 785
+  2026-12: 880
+  2027-01: 24

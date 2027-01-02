@@ -9,14 +9,13 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/performancecopilot/pcp
-stargazers_count: 1086
+stargazers_count: 1087
 updated_at: '2026-12-27'
 archived: false
 current_release:
   tag: 7.2.4
   published_at: '2026-12-21'
 commit_history:
-  2026-01: 352
   2026-02: 221
   2026-03: 285
   2026-04: 146
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 149
   2026-11: 258
   2026-12: 141
+  2027-01: 0

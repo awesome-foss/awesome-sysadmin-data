@@ -9,14 +9,13 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/wazuh/wazuh
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wazuh.webp
-stargazers_count: 18480
-updated_at: '2026-12-23'
+stargazers_count: 18564
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: v4.10.6
-  published_at: '2026-12-22'
+  tag: v5.0.1-rc1
+  published_at: '2026-12-28'
 commit_history:
-  2026-01: 494
   2026-02: 560
   2026-03: 809
   2026-04: 641
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 1568
   2026-10: 1661
   2026-11: 1696
-  2026-12: 468
+  2026-12: 1225
+  2027-01: 0

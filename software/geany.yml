@@ -9,14 +9,13 @@ platforms:
 tags:
   - Editors
 source_code_url: https://github.com/geany/geany
-stargazers_count: 3781
+stargazers_count: 3788
 updated_at: '2026-12-14'
 archived: false
 current_release:
   tag: 2.1.0
   published_at: '2025-07-06'
 commit_history:
-  2026-01: 19
   2026-02: 15
   2026-03: 11
   2026-04: 2
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 6
   2026-11: 22
   2026-12: 7
+  2027-01: 0

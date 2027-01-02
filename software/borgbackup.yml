@@ -8,14 +8,13 @@ platforms:
 tags:
   - Backups
 source_code_url: https://github.com/borgbackup/borg
-stargazers_count: 14169
-updated_at: '2026-12-23'
+stargazers_count: 14219
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: 1.4.6rc1
   published_at: '2026-11-16'
 commit_history:
-  2026-01: 24
   2026-02: 141
   2026-03: 133
   2026-04: 21
@@ -26,4 +25,5 @@ commit_history:
   2026-09: 338
   2026-10: 143
   2026-11: 54
-  2026-12: 40
+  2026-12: 49
+  2027-01: 2

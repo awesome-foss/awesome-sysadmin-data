@@ -8,14 +8,13 @@ platforms:
 tags:
   - Remote Desktop Clients
 source_code_url: https://github.com/TigerVNC/tigervnc
-stargazers_count: 7893
+stargazers_count: 7914
 updated_at: '2026-12-14'
 archived: false
 current_release:
   tag: v1.16.2
   published_at: '2026-03-26'
 commit_history:
-  2026-01: 58
   2026-02: 15
   2026-03: 44
   2026-04: 4
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 83
   2026-11: 15
   2026-12: 12
+  2027-01: 0

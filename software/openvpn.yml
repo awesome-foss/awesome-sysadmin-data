@@ -9,14 +9,13 @@ tags:
   - VPN
 source_code_url: https://github.com/OpenVPN/openvpn
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openvpn.webp
-stargazers_count: 15039
-updated_at: '2026-12-27'
+stargazers_count: 15068
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v2.6.24
   published_at: '2026-12-16'
 commit_history:
-  2026-01: 37
   2026-02: 22
   2026-03: 53
   2026-04: 48
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 44
   2026-10: 67
   2026-11: 192
-  2026-12: 83
+  2026-12: 88
+  2027-01: 0

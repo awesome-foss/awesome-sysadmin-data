@@ -9,11 +9,10 @@ tags:
   - Editors
 source_code_url: https://github.com/emacs-mirror/emacs
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/emacs.webp
-stargazers_count: 5282
-updated_at: '2026-12-28'
+stargazers_count: 5289
+updated_at: '2027-01-01'
 archived: false
 commit_history:
-  2026-01: 385
   2026-02: 387
   2026-03: 264
   2026-04: 328
@@ -24,4 +23,5 @@ commit_history:
   2026-09: 309
   2026-10: 319
   2026-11: 296
-  2026-12: 222
+  2026-12: 232
+  2027-01: 9

@@ -8,14 +8,13 @@ platforms:
 tags:
   - Diagramming
 source_code_url: https://github.com/yuzutech/kroki
-stargazers_count: 4449
+stargazers_count: 4455
 updated_at: '2026-12-26'
 archived: false
 current_release:
   tag: v0.39.0
   published_at: '2026-12-26'
 commit_history:
-  2026-01: 0
   2026-02: 24
   2026-03: 14
   2026-04: 5
@@ -27,3 +26,4 @@ commit_history:
   2026-10: 88
   2026-11: 80
   2026-12: 63
+  2027-01: 0

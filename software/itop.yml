@@ -9,7 +9,7 @@ tags:
   - Configuration Management Database
 source_code_url: https://github.com/Combodo/iTop
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/itop.webp
-stargazers_count: 1246
+stargazers_count: 1247
 updated_at: '2026-12-23'
 archived: false
 current_release:
@@ -25,3 +25,4 @@ commit_history:
   2026-10: 59
   2026-11: 31
   2026-12: 14
+  2027-01: 0

@@ -8,14 +8,13 @@ platforms:
 tags:
   - DNS - Servers
 source_code_url: https://github.com/NLnetLabs/nsd
-stargazers_count: 581
-updated_at: '2026-11-25'
+stargazers_count: 583
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: NSD_4_15_4_REL
   published_at: '2026-10-21'
 commit_history:
-  2026-01: 6
   2026-02: 20
   2026-03: 9
   2026-04: 3
@@ -26,4 +25,5 @@ commit_history:
   2026-09: 28
   2026-10: 31
   2026-11: 30
-  2026-12: 0
+  2026-12: 3
+  2027-01: 0

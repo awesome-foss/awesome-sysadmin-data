@@ -9,14 +9,13 @@ tags:
   - DNS - Control Panels & Domain Management
 source_code_url: https://github.com/domainmod/domainmod
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/domainmod.webp
-stargazers_count: 656
+stargazers_count: 659
 updated_at: '2026-12-12'
 archived: false
 current_release:
   tag: v5.01.0
   published_at: '2026-12-12'
 commit_history:
-  2026-01: 0
   2026-02: 0
   2026-03: 0
   2026-04: 0
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 1
   2026-11: 447
   2026-12: 82
+  2027-01: 0

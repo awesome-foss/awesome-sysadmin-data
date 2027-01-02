@@ -9,14 +9,13 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/NagiosEnterprises/nagioscore
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nagios.webp
-stargazers_count: 2078
-updated_at: '2026-12-09'
+stargazers_count: 2081
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: nagios-4.5.15
   published_at: '2026-12-09'
 commit_history:
-  2026-01: 3
   2026-02: 7
   2026-03: 2
   2026-04: 13
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 0
   2026-10: 33
   2026-11: 4
-  2026-12: 1
+  2026-12: 11
+  2027-01: 0

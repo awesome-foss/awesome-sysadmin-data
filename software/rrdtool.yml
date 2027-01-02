@@ -8,14 +8,13 @@ platforms:
 tags:
   - Metrics & Metric Collection
 source_code_url: https://github.com/oetiker/rrdtool-1.x
-stargazers_count: 1123
-updated_at: '2026-12-28'
+stargazers_count: 1122
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v1.11.0
   published_at: '2026-08-07'
 commit_history:
-  2026-01: 3
   2026-02: 0
   2026-03: 20
   2026-04: 11
@@ -25,5 +24,6 @@ commit_history:
   2026-08: 3
   2026-09: 110
   2026-10: 253
-  2026-11: 39
-  2026-12: 193
+  2026-11: 69
+  2026-12: 249
+  2027-01: 30

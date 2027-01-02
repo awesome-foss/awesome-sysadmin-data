@@ -9,14 +9,13 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/nicolargo/glances
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/glances.webp
-stargazers_count: 34150
-updated_at: '2026-12-26'
+stargazers_count: 34186
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v5.0.1
   published_at: '2026-12-24'
 commit_history:
-  2026-01: 73
   2026-02: 107
   2026-03: 129
   2026-04: 69
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 223
   2026-10: 275
   2026-11: 137
-  2026-12: 253
+  2026-12: 402
+  2027-01: 35

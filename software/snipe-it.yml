@@ -9,14 +9,13 @@ tags:
   - IT Asset Management
 source_code_url: https://github.com/grokability/snipe-it
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/snipe-it.webp
-stargazers_count: 15434
-updated_at: '2026-12-25'
+stargazers_count: 15452
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v8.8.7
-  published_at: '2026-12-21'
+  tag: v8.8.8
+  published_at: '2026-12-31'
 commit_history:
-  2026-01: 259
   2026-02: 294
   2026-03: 536
   2026-04: 409
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 518
   2026-10: 722
   2026-11: 807
-  2026-12: 350
+  2026-12: 402
+  2027-01: 0

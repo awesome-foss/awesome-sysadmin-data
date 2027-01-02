@@ -54,6 +54,7 @@ icon_url: "https://example.com/path/to/icon.png"
 To ensure your issue is dealt with swiftly, please check the following (check the boxes `[x]`):
 
 - [ ] Submit one item per issue. This eases reviewing and speeds up inclusion.
+- [ ] The submission was done by a human, not a machine/LLM.
 - [ ] You have searched the repository for any relevant [issues](https://github.com/awesome-foss/awesome-sysadmin-data/issues) or [PRs](https://github.com/awesome-foss/awesome-sysadmin-data/pulls), including closed ones.
 - [ ] Any software you are adding is not already listed at any of [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted), [dbdb.io](https://dbdb.io/browse).
 - [ ] Any software project you are adding to the list is actively maintained.

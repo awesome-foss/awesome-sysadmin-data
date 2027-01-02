@@ -9,14 +9,13 @@ tags:
   - Backups
 source_code_url: https://github.com/databasus/databasus
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/databasus.webp
-stargazers_count: 9527
-updated_at: '2026-12-27'
+stargazers_count: 9574
+updated_at: '2027-01-01'
 archived: false
 current_release:
-  tag: v3.87.0
-  published_at: '2026-12-28'
+  tag: v3.88.0
+  published_at: '2027-01-01'
 commit_history:
-  2026-01: 155
   2026-02: 76
   2026-03: 122
   2026-04: 24
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 79
   2026-10: 149
   2026-11: 363
-  2026-12: 368
+  2026-12: 370
+  2027-01: 12

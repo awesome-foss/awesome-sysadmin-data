@@ -9,14 +9,13 @@ tags:
   - Service Discovery
 source_code_url: https://github.com/hashicorp/consul
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/consul.png
-stargazers_count: 30164
+stargazers_count: 30170
 updated_at: '2026-12-07'
 archived: false
 current_release:
   tag: v2.1.1
   published_at: '2026-12-01'
 commit_history:
-  2026-01: 9
   2026-02: 22
   2026-03: 34
   2026-04: 33
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 35
   2026-11: 31
   2026-12: 9
+  2027-01: 0

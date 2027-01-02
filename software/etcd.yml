@@ -9,14 +9,13 @@ tags:
   - Service Discovery
 source_code_url: https://github.com/etcd-io/etcd
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/etcd.webp
-stargazers_count: 52894
-updated_at: '2026-12-22'
+stargazers_count: 52938
+updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v3.7.5
   published_at: '2026-12-16'
 commit_history:
-  2026-01: 136
   2026-02: 148
   2026-03: 115
   2026-04: 119
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 62
   2026-10: 89
   2026-11: 129
-  2026-12: 83
+  2026-12: 85
+  2027-01: 0

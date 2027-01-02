@@ -8,11 +8,10 @@ platforms:
 tags:
   - Log Management
 source_code_url: https://github.com/apache/logging-flume
-stargazers_count: 2570
+stargazers_count: 2571
 updated_at: '2026-12-22'
 archived: false
 commit_history:
-  2026-01: 0
   2026-02: 0
   2026-03: 0
   2026-04: 0
@@ -24,6 +23,7 @@ commit_history:
   2026-10: 0
   2026-11: 20
   2026-12: 43
+  2027-01: 0
 current_release:
   tag: rel/2.0.0
   published_at: '2026-12-20'

@@ -9,14 +9,13 @@ tags:
   - Control Panels
 source_code_url: https://github.com/cockpit-project/cockpit
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cockpit.webp
-stargazers_count: 15600
+stargazers_count: 15633
 updated_at: '2026-12-20'
 archived: false
 current_release:
   tag: '375'
   published_at: '2026-12-16'
 commit_history:
-  2026-01: 163
   2026-02: 76
   2026-03: 73
   2026-04: 120
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 118
   2026-11: 89
   2026-12: 81
+  2027-01: 0

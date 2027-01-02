@@ -9,11 +9,10 @@ tags:
   - DNS - Servers
 source_code_url: https://github.com/PowerDNS/pdns
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/powerdns.webp
-stargazers_count: 4560
-updated_at: '2026-12-28'
+stargazers_count: 4565
+updated_at: '2026-12-31'
 archived: false
 commit_history:
-  2026-01: 290
   2026-02: 262
   2026-03: 334
   2026-04: 262
@@ -24,4 +23,5 @@ commit_history:
   2026-09: 285
   2026-10: 221
   2026-11: 361
-  2026-12: 222
+  2026-12: 247
+  2027-01: 0

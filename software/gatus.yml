@@ -11,14 +11,13 @@ tags:
 source_code_url: https://github.com/TwiN/gatus
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/gatus.webp
 demo_url: https://status.twin.sh
-stargazers_count: 13239
+stargazers_count: 13284
 updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v5.38.0
   published_at: '2026-10-28'
 commit_history:
-  2026-01: 15
   2026-02: 8
   2026-03: 14
   2026-04: 13
@@ -30,3 +29,4 @@ commit_history:
   2026-10: 14
   2026-11: 15
   2026-12: 9
+  2027-01: 0

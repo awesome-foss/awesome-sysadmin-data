@@ -9,14 +9,13 @@ tags:
   - Metrics & Metric Collection
 source_code_url: https://github.com/influxdata/telegraf
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/telegraf.webp
-stargazers_count: 17974
+stargazers_count: 17987
 updated_at: '2026-12-15'
 archived: false
 current_release:
   tag: v1.41.0
   published_at: '2026-12-14'
 commit_history:
-  2026-01: 69
   2026-02: 80
   2026-03: 179
   2026-04: 130
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 151
   2026-11: 186
   2026-12: 123
+  2027-01: 0

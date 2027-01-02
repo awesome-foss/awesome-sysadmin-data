@@ -9,14 +9,13 @@ tags:
   - Editors
 source_code_url: https://github.com/micro-editor/micro
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/micro.webp
-stargazers_count: 30167
+stargazers_count: 30180
 updated_at: '2026-12-21'
 archived: false
 current_release:
   tag: nightly
   published_at: '2020-07-05'
 commit_history:
-  2026-01: 15
   2026-02: 7
   2026-03: 13
   2026-04: 8
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 3
   2026-11: 18
   2026-12: 6
+  2027-01: 0

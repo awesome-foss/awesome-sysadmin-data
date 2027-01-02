@@ -10,14 +10,13 @@ tags:
   - Diagramming
 source_code_url: https://github.com/jgraph/drawio
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/diagrams-net.webp
-stargazers_count: 10085
-updated_at: '2026-12-23'
+stargazers_count: 10151
+updated_at: '2026-12-29'
 archived: false
 current_release:
   tag: v33.0.9
   published_at: '2026-12-23'
 commit_history:
-  2026-01: 6
   2026-02: 2
   2026-03: 6
   2026-04: 2
@@ -28,4 +27,5 @@ commit_history:
   2026-09: 8
   2026-10: 11
   2026-11: 4
-  2026-12: 10
+  2026-12: 11
+  2027-01: 0

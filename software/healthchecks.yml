@@ -9,14 +9,13 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/healthchecks/healthchecks
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/healthchecks.webp
-stargazers_count: 10665
+stargazers_count: 10691
 updated_at: '2026-12-28'
 archived: false
 current_release:
   tag: v5.1
   published_at: '2026-12-14'
 commit_history:
-  2026-01: 28
   2026-02: 12
   2026-03: 47
   2026-04: 22
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 55
   2026-11: 28
   2026-12: 30
+  2027-01: 0

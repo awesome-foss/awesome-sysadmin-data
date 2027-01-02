@@ -10,14 +10,13 @@ tags:
   - IT Asset Management
 source_code_url: https://github.com/opendcim/openDCIM
 demo_url: https://opendcim.org/demo.html
-stargazers_count: 374
+stargazers_count: 376
 updated_at: '2026-12-27'
 archived: false
 current_release:
   tag: '26.02'
   published_at: '2026-12-23'
 commit_history:
-  2026-01: 18
   2026-02: 0
   2026-03: 0
   2026-04: 1
@@ -29,3 +28,4 @@ commit_history:
   2026-10: 22
   2026-11: 9
   2026-12: 25
+  2027-01: 0

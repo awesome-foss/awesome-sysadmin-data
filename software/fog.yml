@@ -9,14 +9,13 @@ platforms:
 tags:
   - Miscellaneous
 source_code_url: https://github.com/FOGProject/fogproject
-stargazers_count: 1736
-updated_at: '2026-12-18'
+stargazers_count: 1741
+updated_at: '2026-12-29'
 archived: false
 current_release:
-  tag: 1.8.1.30
-  published_at: '2026-12-18'
+  tag: 1.9.0-RC-3
+  published_at: '2027-01-01'
 commit_history:
-  2026-01: 19
   2026-02: 26
   2026-03: 38
   2026-04: 2
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 671
   2026-10: 249
   2026-11: 651
-  2026-12: 2095
+  2026-12: 3364
+  2027-01: 0

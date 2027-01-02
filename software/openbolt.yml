@@ -9,13 +9,12 @@ tags:
   - Automation
 source_code_url: https://github.com/OpenVoxProject/openbolt
 stargazers_count: 35
-updated_at: '2026-12-26'
+updated_at: '2026-12-30'
 archived: false
 current_release:
   tag: 9.1.0
   published_at: '2026-11-19'
 commit_history:
-  2026-01: 7
   2026-02: 5
   2026-03: 58
   2026-04: 35
@@ -26,4 +25,5 @@ commit_history:
   2026-09: 56
   2026-10: 77
   2026-11: 134
-  2026-12: 114
+  2026-12: 132
+  2027-01: 0

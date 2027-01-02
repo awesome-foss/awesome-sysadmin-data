@@ -9,11 +9,10 @@ tags:
   - Distributed Filesystems
 source_code_url: https://github.com/ceph/ceph
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ceph.webp
-stargazers_count: 17368
-updated_at: '2026-12-28'
+stargazers_count: 17382
+updated_at: '2027-01-01'
 archived: false
 commit_history:
-  2026-01: 399
   2026-02: 637
   2026-03: 1033
   2026-04: 815
@@ -23,5 +22,6 @@ commit_history:
   2026-08: 1153
   2026-09: 1133
   2026-10: 1475
-  2026-11: 1487
-  2026-12: 1200
+  2026-11: 1491
+  2026-12: 1454
+  2027-01: 20

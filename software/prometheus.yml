@@ -9,14 +9,13 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/prometheus/prometheus
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/prometheus.webp
-stargazers_count: 68494
-updated_at: '2026-12-27'
+stargazers_count: 68634
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v3.17.0
   published_at: '2026-12-11'
 commit_history:
-  2026-01: 206
   2026-02: 237
   2026-03: 203
   2026-04: 170
@@ -26,5 +25,6 @@ commit_history:
   2026-08: 300
   2026-09: 260
   2026-10: 406
-  2026-11: 202
-  2026-12: 284
+  2026-11: 207
+  2026-12: 314
+  2027-01: 3

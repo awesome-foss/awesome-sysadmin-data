@@ -6,6 +6,7 @@ Thanks for taking the time to suggest an addition to awesome-sysadmin!
 To ensure your Pull Request is dealt with swiftly, please check the following (check the boxes `[x]`):
 
 - [ ] Submit one item per pull request. This eases reviewing and speeds up inclusion.
+- [ ] The submission was done by a human, not a machine/LLM.
 - [ ] Your addition is [Free software](https://en.wikipedia.org/wiki/Free_software).
 - [ ] You have searched the repository for any relevant [issues](https://github.com/awesome-foss/awesome-sysadmin-data/issues) or [PRs](https://github.com/awesome-foss/awesome-sysadmin-data/pulls), including closed ones.
 - [ ] Any software you are adding is not already listed at any of [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted), [dbdb.io](https://dbdb.io/browse).

@@ -9,14 +9,13 @@ tags:
   - Control Panels
 source_code_url: https://github.com/webmin/webmin
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/webmin.webp
-stargazers_count: 6222
-updated_at: '2026-12-27'
+stargazers_count: 6239
+updated_at: '2027-01-02'
 archived: false
 current_release:
-  tag: '2.690'
-  published_at: '2026-12-26'
+  tag: '2.691'
+  published_at: '2026-12-31'
 commit_history:
-  2026-01: 66
   2026-02: 75
   2026-03: 58
   2026-04: 101
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 137
   2026-10: 260
   2026-11: 662
-  2026-12: 270
+  2026-12: 307
+  2027-01: 15

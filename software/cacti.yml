@@ -9,14 +9,13 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/Cacti/cacti
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cacti.webp
-stargazers_count: 1910
-updated_at: '2026-12-27'
+stargazers_count: 1912
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: release/1.2.31
   published_at: '2026-06-15'
 commit_history:
-  2026-01: 37
   2026-02: 50
   2026-03: 100
   2026-04: 20
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 97
   2026-10: 180
   2026-11: 231
-  2026-12: 428
+  2026-12: 430
+  2027-01: 0

@@ -8,14 +8,13 @@ platforms:
 tags:
   - Distributed Filesystems
 source_code_url: https://github.com/perkeep/perkeep
-stargazers_count: 7296
-updated_at: '2026-11-16'
+stargazers_count: 7297
+updated_at: '2026-12-31'
 archived: false
 current_release:
-  tag: v0.12
-  published_at: '2025-11-11'
+  tag: v0.13
+  published_at: '2026-12-31'
 commit_history:
-  2026-01: 7
   2026-02: 2
   2026-03: 0
   2026-04: 0
@@ -26,4 +25,5 @@ commit_history:
   2026-09: 7
   2026-10: 313
   2026-11: 112
-  2026-12: 0
+  2026-12: 20
+  2027-01: 0

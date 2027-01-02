@@ -9,14 +9,13 @@ tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/Icinga/icinga2
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/icinga.webp
-stargazers_count: 2258
+stargazers_count: 2259
 updated_at: '2026-12-09'
 archived: false
 current_release:
   tag: v2.16.7
   published_at: '2026-12-07'
 commit_history:
-  2026-01: 40
   2026-02: 39
   2026-03: 82
   2026-04: 104
@@ -28,3 +27,4 @@ commit_history:
   2026-10: 100
   2026-11: 27
   2026-12: 26
+  2027-01: 0

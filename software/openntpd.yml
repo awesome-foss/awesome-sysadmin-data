@@ -9,10 +9,9 @@ tags:
   - Time Servers
 source_code_url: https://github.com/openntpd-portable/openntpd-openbsd/
 stargazers_count: 24
-updated_at: '2026-09-18'
+updated_at: '2026-12-31'
 archived: false
 commit_history:
-  2026-01: 2
   2026-02: 0
   2026-03: 10
   2026-04: 6
@@ -22,5 +21,6 @@ commit_history:
   2026-08: 24
   2026-09: 16
   2026-10: 0
-  2026-11: 0
-  2026-12: 0
+  2026-11: 13
+  2026-12: 17
+  2027-01: 0

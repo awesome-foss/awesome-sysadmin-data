@@ -9,14 +9,13 @@ tags:
   - Backups
 source_code_url: https://github.com/Portabase/portabase
 icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/portabase.webp
-stargazers_count: 2002
-updated_at: '2026-12-26'
+stargazers_count: 2010
+updated_at: '2026-12-30'
 archived: false
 current_release:
-  tag: 1.39.3
-  published_at: '2026-12-26'
+  tag: 1.39.4
+  published_at: '2026-12-30'
 commit_history:
-  2026-01: 180
   2026-02: 141
   2026-03: 356
   2026-04: 22
@@ -27,4 +26,5 @@ commit_history:
   2026-09: 68
   2026-10: 188
   2026-11: 210
-  2026-12: 314
+  2026-12: 318
+  2027-01: 0
