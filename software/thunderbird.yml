@@ -9,3 +9,4 @@ platforms:
 tags:
   - Mail Clients
 source_code_url: https://hg.mozilla.org/comm-central/file
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/thunderbird.webp

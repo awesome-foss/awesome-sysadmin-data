@@ -8,6 +8,7 @@ platforms:
 tags:
   - Log Management
 source_code_url: https://github.com/allinurl/goaccess
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/goaccess.webp
 stargazers_count: 21251
 updated_at: '2027-01-01'
 archived: false

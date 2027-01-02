@@ -8,6 +8,7 @@ platforms:
 tags:
   - Network Configuration Management
 source_code_url: https://github.com/phpipam/phpipam
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/phpipam.webp
 stargazers_count: 2848
 updated_at: '2026-12-26'
 archived: false

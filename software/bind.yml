@@ -8,3 +8,4 @@ platforms:
 tags:
   - DNS - Servers
 source_code_url: https://gitlab.isc.org/isc-projects/bind9
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/isc-bind9.webp

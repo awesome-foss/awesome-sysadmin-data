@@ -8,6 +8,7 @@ platforms:
 tags:
   - Configuration Management Database
 source_code_url: https://github.com/netbox-community/netbox
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/netbox.webp
 demo_url: https://demo.netbox.dev/
 stargazers_count: 22253
 updated_at: '2026-12-31'

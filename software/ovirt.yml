@@ -8,3 +8,4 @@ platforms:
 tags:
   - Virtualization
 source_code_url: https://github.com/oVirt
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ovirt.webp

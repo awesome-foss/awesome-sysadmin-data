@@ -8,3 +8,4 @@ platforms:
 tags:
   - Software Containers
 source_code_url: https://www.docker.com/community/open-source/
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/docker.webp

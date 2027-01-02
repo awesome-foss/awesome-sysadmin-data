@@ -9,3 +9,4 @@ platforms:
 tags:
   - Virtualization
 source_code_url: https://git.proxmox.com/
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/proxmox.webp

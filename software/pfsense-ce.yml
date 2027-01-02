@@ -10,6 +10,7 @@ platforms:
 tags:
   - Router
 source_code_url: https://github.com/pfsense/pfsense
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pfsense.webp
 stargazers_count: 5830
 updated_at: '2026-03-31'
 archived: false

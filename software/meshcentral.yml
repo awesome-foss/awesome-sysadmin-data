@@ -9,6 +9,7 @@ platforms:
 tags:
   - Control Panels
 source_code_url: https://github.com/MeshCentral-org/MeshCentral
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/meshcentral.webp
 stargazers_count: 8022
 updated_at: '2027-01-01'
 archived: false

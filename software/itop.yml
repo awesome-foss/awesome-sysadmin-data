@@ -8,6 +8,7 @@ platforms:
 tags:
   - Configuration Management Database
 source_code_url: https://github.com/Combodo/iTop
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/itop.webp
 stargazers_count: 1247
 updated_at: '2026-12-23'
 archived: false

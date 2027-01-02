@@ -8,6 +8,7 @@ platforms:
 tags:
   - Troubleshooting
 source_code_url: https://gitlab.com/wireshark/wireshark
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wireshark.webp
 stargazers_count: 1702
 updated_at: '2027-01-01'
 archived: false

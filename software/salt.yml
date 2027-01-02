@@ -8,6 +8,7 @@ platforms:
 tags:
   - Configuration Management
 source_code_url: https://github.com/saltstack/salt
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/salt-project.webp
 stargazers_count: 15822
 updated_at: '2026-12-10'
 archived: false

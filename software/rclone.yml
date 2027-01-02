@@ -8,6 +8,7 @@ platforms:
 tags:
   - Backups
 source_code_url: https://github.com/rclone/rclone
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/rclone.webp
 stargazers_count: 62104
 updated_at: '2026-12-31'
 archived: false

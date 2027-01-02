@@ -8,3 +8,4 @@ platforms:
 tags:
   - Backups
 source_code_url: https://git.proxmox.com/?p=proxmox-backup.git;a=tree
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/proxmox-backup-server.webp

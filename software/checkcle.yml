@@ -8,6 +8,7 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/operacle/checkcle
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/check-cle.webp
 stargazers_count: 3337
 updated_at: '2026-07-17'
 archived: false

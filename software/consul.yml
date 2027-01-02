@@ -8,6 +8,7 @@ platforms:
 tags:
   - Service Discovery
 source_code_url: https://github.com/hashicorp/consul
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/consul.png
 stargazers_count: 30170
 updated_at: '2026-12-07'
 archived: false

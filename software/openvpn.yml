@@ -8,6 +8,7 @@ platforms:
 tags:
   - VPN
 source_code_url: https://github.com/OpenVPN/openvpn
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openvpn.webp
 stargazers_count: 15068
 updated_at: '2026-12-31'
 archived: false

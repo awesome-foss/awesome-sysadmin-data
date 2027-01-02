@@ -8,3 +8,4 @@ platforms:
 tags:
   - Virtualization
 source_code_url: https://xenbits.xenproject.org/gitweb/?p=xen.git;a=tree;hb=HEAD
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/xen.webp

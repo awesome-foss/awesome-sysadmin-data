@@ -8,6 +8,7 @@ platforms:
 tags:
   - IT Asset Management
 source_code_url: https://github.com/grokability/snipe-it
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/snipe-it.webp
 stargazers_count: 15452
 updated_at: '2026-12-31'
 archived: false

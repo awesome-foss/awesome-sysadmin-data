@@ -8,6 +8,7 @@ platforms:
 tags:
   - Monitoring & Status Pages
 source_code_url: https://github.com/kuvasz-uptime/kuvasz
+icon_url: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kuvasz-uptime.webp
 demo_url: https://kuvasz-uptime.dev/demo/
 stargazers_count: 774
 updated_at: '2027-01-01'
