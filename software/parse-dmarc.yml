@@ -14,7 +14,7 @@ tags:
 depends_3rdparty: true
 related_software_url: https://github.com/domainaware/parsedmarc
 stargazers_count: 245
-updated_at: '2026-12-24'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v1.8.0
@@ -27,4 +27,4 @@ commit_history:
   2026-10: 33
   2026-11: 13
   2026-12: 29
-  2027-01: 0
+  2027-01: 1

@@ -8,8 +8,8 @@ platforms:
   - C
 tags:
   - Monitoring & Status Pages
-stargazers_count: 8543
-updated_at: '2026-12-30'
+stargazers_count: 8544
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: 3.5.3
@@ -22,4 +22,4 @@ commit_history:
   2026-10: 12
   2026-11: 9
   2026-12: 42
-  2027-01: 0
+  2027-01: 1

@@ -9,7 +9,7 @@ tags:
   - DNS - Control Panels & Domain Management
 source_code_url: https://github.com/poweradmin/poweradmin
 stargazers_count: 944
-updated_at: '2026-12-31'
+updated_at: '2027-01-01'
 archived: false
 current_release:
   tag: v4.1.5
@@ -25,5 +25,5 @@ commit_history:
   2026-09: 801
   2026-10: 619
   2026-11: 446
-  2026-12: 245
-  2027-01: 0
+  2026-12: 246
+  2027-01: 1

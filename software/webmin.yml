@@ -8,8 +8,8 @@ platforms:
 tags:
   - Control Panels
 source_code_url: https://github.com/webmin/webmin
-stargazers_count: 6236
-updated_at: '2027-01-01'
+stargazers_count: 6239
+updated_at: '2027-01-02'
 archived: false
 current_release:
   tag: '2.691'
@@ -26,4 +26,4 @@ commit_history:
   2026-10: 260
   2026-11: 662
   2026-12: 307
-  2027-01: 1
+  2027-01: 15
