@@ -1,0 +1,15 @@
+name: Monitee agent
+website_url: https://monitee.app/
+source_code_url: https://github.com/Krillsson/monitee-agent
+description: Server monitoring agent with a GraphQL API and Android and iOS apps. Tracks hardware metrics, Docker containers, systemd services and logs, runs HTTP/TCP/ping/DNS checks and sends alerts.
+licenses:
+  - Apache-2.0
+platforms:
+  - Java
+  - deb
+  - Docker
+tags:
+  - Monitoring & Status Pages
+  - Metrics & Metric Collection
+  - Log Management
+  - Troubleshooting
